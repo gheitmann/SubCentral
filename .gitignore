@@ -1,0 +1,11 @@
+packages/
+_incoming/
+*.log
+*.csv
+*.suo
+*.user
+.vs/
+packaging/indexed.xml
+bin/
+obj/
+build/*.dll
