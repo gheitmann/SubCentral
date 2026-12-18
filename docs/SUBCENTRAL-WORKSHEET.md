@@ -1,6 +1,6 @@
-# SubCentral 1.2.8 - port notes (MediaPortal 1.39)
+# SubCentral 1.2.9 - port notes (MediaPortal 1.39)
 
-State: released as `gheitmann/SubCentral` v1.2.8.999.
+State: released as `gheitmann/SubCentral` v1.2.9.999 (skin port on top of 1.2.8.999).
 
 ## Source
 
@@ -46,3 +46,29 @@ State: released as `gheitmann/SubCentral` v1.2.8.999.
 - Clean client x64/x86: plugin DLL loads (`file version: 1.2.8`), window init
   `SubCentral.GUI.SubCentralGUI`, then the plugin reports a missing skin because no
   Titan/DefaultWideHD skin files are shipped yet.
+
+## Version 1.2.9.999 - Titan skin files
+
+- New folder `SubCentral/GUI/Skins/Titan` with 1920x1080 skin files:
+  `SubCentral.xml` (window 84623, hidden menu actiongroup with Back, Languages,
+  Modify search, Delete subtitles, Sort), `SubCentral.Main.xml` (About textbox
+  912), `SubCentral.Search.xml` (listcontrol 50, poster 911, detail labels),
+  `SubCentral.ModifySearch.xml` (buttons 211-217, 221-226, Clear files 214,
+  files textboxscrollup) and media (hover_subcentral.png 1920x1080 from
+  MediaPortal Base `BH Subcentral.jpg`, defaultSubtitles*.png, Logos).
+  Titan already ships `DialogMultiSelect.xml` (window 2100, IDs 3/10/11).
+- Packaging: new group `Titan skin files` (9 files) in `packaging/template.xml`,
+  `MpeIndex` -> `packaging/indexed.xml`, `tools/package.py` -> 68 payload files,
+  2,776,293 B, SHA-256
+  `cdd385d2f37301f9ae730131a2a5607427785331137554267a930c184d22f989`.
+- Version 1.2.9.0 (VersionInfo.cs), package 1.2.9.999; build via
+  `dotnet msbuild ... -p:Configuration=Release -p:Platform=AnyCPU
+  -p:TargetFrameworkRootPath=...` and `tools/merge.py`.
+- Static audit of the four Titan files against the Titan skin: 0 parse errors,
+  0 unresolved textures, 0 unknown fonts, 0 missing imports.
+- Clean clients audit-base-x64 and audit-base-x86: P2 pass, window 84623 renders
+  `SubCentral - About` on Titan (1952x1148 screenshots show Titan header, clock,
+  about text, page 1/2). x64 log errors 0; x86 baseline FilterChecker/SQLiteClient.
+- Not opened in the clean clients: search results view (needs MovingPictures or
+  MP-TVSeries as data source) and manual search view (needs a configured download
+  folder). All controls required by `CheckAndTranslateSkin` are resolved.

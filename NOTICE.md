@@ -35,6 +35,13 @@ plugin.
 7. Package template from `Release/SubCentral.xmp2` with version 1.2.8.999,
    widened MediaPortal dependency (1.4.0.0 - 1.999, warning only) and
    `Force to uninstall on update` = no.
+8. Version 1.2.9.999 adds Titan 1920x1080 skin files for the default
+   MediaPortal 1.39 skin (`SubCentral.xml`, `SubCentral.Main.xml`,
+   `SubCentral.Search.xml`, `SubCentral.ModifySearch.xml` and media). They follow
+   the plug-in control IDs and the Titan skin conventions; the background image
+   is the MediaPortal Base `BH Subcentral.jpg` (1920x1080). The legacy Default and
+   DefaultWide skin files are unchanged; DefaultWideHD ships its own files with
+   MediaPortal 1.39.
 
 MediaPortal is a trademark of its respective owners. This port is not affiliated
 with or endorsed by the MediaPortal team.

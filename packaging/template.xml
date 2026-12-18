@@ -17,14 +17,14 @@
               <ZipFileName>Installer{CopyFile}\{b3b3fa19-a53a-4997-8b8a-1fd4438d9ac7}-SubCentral.dll</ZipFileName>
               <DestinationFilename>%Plugins%\Windows\SubCentral.dll</DestinationFilename>
             </FileItem>
-          <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>..\ExtraDeps\SubtitleDownloader.dll</LocalFileName>
               <ZipFileName>Installer{CopyFile}\{5ba88db4-f610-518f-9f5e-542634f69060}-SubtitleDownloader.dll</ZipFileName>
               <DestinationFilename>%Plugins%\Windows\SubtitleDownloader.dll</DestinationFilename>
             </FileItem>
-          <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
               <Param1 />
               <UpdateOption>AlwaysOverwrite</UpdateOption>
               <LocalFileName>..\ExtraDeps\MediaInfo.Wrapper.dll</LocalFileName>
@@ -477,6 +477,79 @@ Titulky.com: katulus</Description>
           </Items>
         </Files>
       </GroupItem>
+      <GroupItem Name="Titan skin files">
+        <ParentGroup />
+        <DisplayName>Titan skin files</DisplayName>
+        <DefaulChecked>true</DefaulChecked>
+        <Description>Titan skin files</Description>
+        <Files>
+          <Items>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\Media\Logos\nosubtitles.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a57b3185-719d-5b2e-9d78-165771ae3c9d}-nosubtitles.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\Logos\nosubtitles.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\Media\defaultSubtitles.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{4152bedb-c0ff-5b8e-8ad3-09e4529385bc}-defaultSubtitles.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\defaultSubtitles.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\Media\defaultSubtitlesFolder.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{7a4048ee-9182-5d9b-9bc6-4b2b8e2fa681}-defaultSubtitlesFolder.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\defaultSubtitlesFolder.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\Media\defaultSubtitlesFolderBack.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c7baefbb-e25a-5aac-87e2-b3564f6b624a}-defaultSubtitlesFolderBack.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\defaultSubtitlesFolderBack.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\Media\hover_subcentral.png</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a3f7a6c1-c62e-57fa-9d4a-9af6f0957dd6}-hover_subcentral.png</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\Media\hover_subcentral.png</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\SubCentral.Main.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{c55bd1fd-e327-5860-9110-56d3cc65e7bc}-SubCentral.Main.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\SubCentral.Main.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\SubCentral.ModifySearch.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{164b3a57-f5e5-5072-99f4-69c0a821d34e}-SubCentral.ModifySearch.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\SubCentral.ModifySearch.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\SubCentral.Search.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{a8180de7-58af-5bea-8a6f-dd7e97e68c1e}-SubCentral.Search.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\SubCentral.Search.xml</DestinationFilename>
+            </FileItem>
+            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
+              <Param1 />
+              <UpdateOption>AlwaysOverwrite</UpdateOption>
+              <LocalFileName>..\SubCentral\GUI\Skins\Titan\SubCentral.xml</LocalFileName>
+              <ZipFileName>Installer{CopyFile}\{b00f6bf7-a413-5006-9748-8e9d98c4d9e2}-SubCentral.xml</ZipFileName>
+              <DestinationFilename>%Skin%\Titan\SubCentral.xml</DestinationFilename>
+            </FileItem>
+          </Items>
+        </Files>
+      </GroupItem>
     </Items>
   </Groups>
   <Sections>
@@ -682,7 +755,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Version>
       <Major>1</Major>
       <Minor>2</Minor>
-      <Build>8</Build>
+      <Build>9</Build>
       <Revision>999</Revision>
     </Version>
     <ExtensionDescription>SubCentral is a standalone subtitles plug-in for the MediaPortal HTPC application. The purpose of the plug-in is to allow user to search and download subtitles for movies or TV shows managed by popular Moving Pictures and MP-TVSeries plug-ins. It also has the interfaces to allow easy implementation and integration in any other plug-in.</ExtensionDescription>
@@ -1129,4 +1202,4 @@ Click Next to continue or Cancel to exit Setup.</Value>
       </FileItem>
     </Items>
   </UniqueFileList>
-  </PackageClass>
+</PackageClass>

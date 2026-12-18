@@ -14,12 +14,12 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 
 | Item | Value |
 |---|---|
-| Version | **1.2.8.999** (upstream xmp2 1.2.7.0, assembly 1.2.8.0) |
-| Package | `dist/SubCentral-1.2.8.999-MP139.mpe1` - 59 payload files, 1.90 MB |
+| Version | **1.2.9.999** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
+| Package | `dist/SubCentral-1.2.9.999-MP139.mpe1` - 68 payload files, 2.78 MB |
 | Plugin | `%Plugins%\Windows\SubCentral.dll` (AnyCPU, ILMerge of SubCentral + NLog 3.1.0 with `/internalize`) |
 | Dependencies | `SubtitleDownloader.dll` 3.1.4, `MediaInfo.Wrapper.dll` (added to `%Plugins%\Windows`) |
 | Subtitle providers | 11 files in `%Base%\SubtitleDownloaders` (ItalianSubs, SeriesSub, SousTitresEu, Sratim, SubsCenterOrg, Subsfactory, Titlovi.com, TitulkyCom) |
-| Skin files | Default and DefaultWide (16 files each), 10 languages, 2 thumbs |
+| Skin files | Titan (9 files), Default and DefaultWide (16 files each), 10 languages, 2 thumbs |
 
 ## What the port changes
 
@@ -41,6 +41,10 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
   compiled against; the merged plugin needs no external NLog.
 - `SubtitleDownloader.dll` and `MediaInfo.Wrapper.dll` added to the package (the
   upstream xmp2 did not list them).
+- Titan 1920x1080 skin files added (`SubCentral.xml`, `SubCentral.Main.xml`,
+  `SubCentral.Search.xml`, `SubCentral.ModifySearch.xml` plus media) for the
+  default MediaPortal 1.39 skin. The package installs them to `%Skin%\Titan`;
+  the stock DefaultWideHD skin files of MediaPortal 1.39 are used unchanged.
 - Package from `Release/SubCentral.xmp2` via `tools/xmp2_to_template.py`,
   `MpeIndex`, `tools/package.py`; MediaPortal dependency widened to
   1.4.0.0 - 1.999 (warning only); `Force to uninstall on update` = no.
@@ -50,16 +54,19 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 | Check | Result |
 |---|---|
 | Build against 1.39 | Release build, 0 errors (MSBuild, Build Tools 18, net472 reference assemblies) |
-| Assembly identity | `SubCentral, Version=1.2.8.0`, `CompatibleVersion 1.39.0.0 / 1.6.100.0`, target framework 4.7.2, no NLog reference |
+| Assembly identity | `SubCentral, Version=1.2.9.0`, `CompatibleVersion 1.39.0.0 / 1.6.100.0`, target framework 4.7.2, no NLog reference |
 | Clean 1.39 preflight (x64/x86) | missing optional plugin assemblies MyFilms, MP-TVSeries, MovingPictures, Cornerstone (expected without those plug-ins) |
-| Preflight with dependency set | PASS (MovingPictures 1.9.0.1, mvCentral/Cornerstone, MP-TVSeries 4.5.1.999, MyFilms) |
-| MP-TVSeries preflight with dependency set | PASS - SubCentral 1.2.2.312 -> 1.2.8.0 resolved by simple name |
-| Clean client x64 / x86 | `PluginManager: '...\SubCentral.dll' file version: 1.2.8`, `Window: SubCentral.GUI.SubCentralGUI init` |
-| GUI window | opens, then reports a missing skin because no 1.39 skin files (Titan/DefaultWideHD) are shipped; see open items |
+| Preflight with dependency set | PASS (MovingPictures 1.9.0.1, Cornerstone, MP-TVSeries 4.5.1.999, MyFilms) |
+| MP-TVSeries preflight with dependency set | PASS - SubCentral 1.2.2.312 -> 1.2.9.0 resolved by simple name |
+| Clean client x64 / x86 | `PluginManager: '...\SubCentral.dll' file version: 1.2.9`, `Window: SubCentral.GUI.SubCentralGUI init` |
+| GUI window on Titan | renders in both clients (1952x1148 screenshots: Titan header `SubCentral - About`, clock/date, about text, page 1/2); x64 log errors 0, x86 baseline errors only |
 
 ## Open items
 
-- Skin files for the 1.39 skins (Titan, DefaultWideHD) are not ported yet; the
-  package still ships the legacy Default/DefaultWide skins.
+- The search result view requires Moving Pictures or MP-TVSeries as data source;
+  the manual search view requires a configured download folder. Both views are
+  included in the Titan skin files and all controls required by the plug-in are
+  resolved (`CheckAndTranslateSkin` passes), but they are not opened in the clean
+  test clients.
 
 Origin and licence: see `NOTICE.md`.
