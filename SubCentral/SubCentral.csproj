@@ -10,7 +10,7 @@
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>SubCentral</RootNamespace>
     <AssemblyName>SubCentral</AssemblyName>
-    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <StartupObject>
     </StartupObject>
@@ -61,15 +61,15 @@
   <ItemGroup>
     <Reference Include="Common.GUIPlugins">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Common.GUIPlugins.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Common.GUIPlugins.dll</HintPath>
     </Reference>
     <Reference Include="Common.Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Common.Utils.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Common.Utils.dll</HintPath>
     </Reference>
     <Reference Include="Core">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Core.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Core.dll</HintPath>
     </Reference>
     <Reference Include="Cornerstone, Version=1.0.6.1116, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -77,15 +77,15 @@
     </Reference>
     <Reference Include="Databases">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Databases.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Databases.dll</HintPath>
     </Reference>
     <Reference Include="Dialogs">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Dialogs.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Dialogs.dll</HintPath>
     </Reference>
     <Reference Include="GUIVideos">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\GUIVideos.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\GUIVideos.dll</HintPath>
     </Reference>
     <Reference Include="MediaInfo.Wrapper, Version=21.9.3.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\MediaInfo.Wrapper.21.9.3\lib\net40\MediaInfo.Wrapper.dll</HintPath>
@@ -130,7 +130,7 @@
     <Reference Include="System.Xml" />
     <Reference Include="Utils">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\External\MediaPortal v1.23\Utils.dll</HintPath>
+      <HintPath>..\External\MediaPortal 1.39\Utils.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -311,12 +311,8 @@
   </Target>
   -->
   <PropertyGroup>
-    <PostBuildEvent>cd $(TargetDir)
-if exist SubCentral_UNMERGED.dll del SubCentral_UNMERGED.dll
-ren SubCentral.dll SubCentral_UNMERGED.dll
-echo Merging...
-call "$(SolutionDir)packages\ilmerge.2.13.0307\ilmerge.exe" /targetplatform:"v4,C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.0" /out:SubCentral.dll SubCentral_UNMERGED.dll NLog.dll
-echo Merge done.</PostBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
     <PreBuildEvent>
     </PreBuildEvent>
   </PropertyGroup>

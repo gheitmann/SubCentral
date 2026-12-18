@@ -38,7 +38,7 @@ using MediaPortal.Common.Utils;
 //[assembly: AssemblyFileVersion("0.9.1.0")]
 
 // Define that our plugin is designed for MediaPortal 1.7 - the MP dlls have been slightly restructured and it's using .net 4 now, so not backward compatible
-[assembly: CompatibleVersion("1.6.100.0", "1.6.100.0")]
+[assembly: CompatibleVersion("1.39.0.0", "1.6.100.0")]
 
 // Tell MediaPortal which subsystems this plugin will use, so it can check for compatiblity
 [assembly: UsesSubsystem("MP.SkinEngine")]

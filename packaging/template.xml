@@ -34,23 +34,6 @@
           </Items>
         </Files>
       </GroupItem>
-      <GroupItem Name="Utilities">
-        <ParentGroup />
-        <DisplayName>Utilities</DisplayName>
-        <DefaulChecked>true</DefaulChecked>
-        <Description>Utilities</Description>
-        <Files>
-          <Items>
-            <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
-              <Param1 />
-              <UpdateOption>OverwriteIfOlder</UpdateOption>
-              <LocalFileName>..\packages\NLog.3.1.0.0\lib\net40\NLog.dll</LocalFileName>
-              <ZipFileName>Installer{CopyFile}\{c0c1a13f-2a46-47fa-bdd0-af68d3be0b38}-NLog.dll</ZipFileName>
-              <DestinationFilename>%Base%\NLog.dll</DestinationFilename>
-            </FileItem>
-          </Items>
-        </Files>
-      </GroupItem>
       <GroupItem Name="Additional subtitle providers">
         <ParentGroup />
         <DisplayName>Additional subtitle providers</DisplayName>
@@ -699,7 +682,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
     <Version>
       <Major>1</Major>
       <Minor>2</Minor>
-      <Build>7</Build>
+      <Build>8</Build>
       <Revision>999</Revision>
     </Version>
     <ExtensionDescription>SubCentral is a standalone subtitles plug-in for the MediaPortal HTPC application. The purpose of the plug-in is to allow user to search and download subtitles for movies or TV shows managed by popular Moving Pictures and MP-TVSeries plug-ins. It also has the interfaces to allow easy implementation and integration in any other plug-in.</ExtensionDescription>
@@ -708,7 +691,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
 </VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>https://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=27&amp;cf_id=24</OnlineLocation>
-    <ReleaseDate>2017-05-28T00:00:00</ReleaseDate>
+    <ReleaseDate>2026-12-18T00:00:00</ReleaseDate>
     <Tags>subcentral,subtitles,movies,tv shows,series,moving pictures,mp-tvseries,tvseries</Tags>
     <Location>.\Releases\SubCentral_v[Version].mpe1</Location>
     <Params>
@@ -736,7 +719,7 @@ Click Next to continue or Cancel to exit Setup.</Value>
           <Description>Online stored screenshot urls separated by ; </Description>
         </SectionParam>
         <SectionParam Name="Force to uninstall on update">
-          <Value>YES</Value>
+          <Value>no</Value>
           <ValueType>Bool</ValueType>
           <Description>Show dialog and force to uninstall previous version when updating an extension. Should only be disabled if you are using an NSIS/MSI installer.</Description>
         </SectionParam>
@@ -751,13 +734,6 @@ Click Next to continue or Cancel to exit Setup.</Value>
         <LocalFileName>..\SubCentral\bin\Release\SubCentral.dll</LocalFileName>
         <ZipFileName>Installer{CopyFile}\{b3b3fa19-a53a-4997-8b8a-1fd4438d9ac7}-SubCentral.dll</ZipFileName>
         <DestinationFilename>%Plugins%\Windows\SubCentral.dll</DestinationFilename>
-      </FileItem>
-      <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
-        <Param1 />
-        <UpdateOption>OverwriteIfOlder</UpdateOption>
-        <LocalFileName>..\packages\NLog.3.1.0.0\lib\net40\NLog.dll</LocalFileName>
-        <ZipFileName>Installer{CopyFile}\{c0c1a13f-2a46-47fa-bdd0-af68d3be0b38}-NLog.dll</ZipFileName>
-        <DestinationFilename>%Base%\NLog.dll</DestinationFilename>
       </FileItem>
       <FileItem InstallType="CopyFile" SystemFile="false" Modified="true">
         <Param1 />
