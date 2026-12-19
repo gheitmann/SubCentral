@@ -14,7 +14,7 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 
 | Item | Value |
 |---|---|
-| Version | **1.2.9.999** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
+| Version | **1.2.10.999** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
 | Package | `dist/SubCentral-1.2.9.999-MP139.mpe1` - 68 payload files, 2.78 MB |
 | Plugin | `%Plugins%\Windows\SubCentral.dll` (AnyCPU, ILMerge of SubCentral + NLog 3.1.0 with `/internalize`) |
 | Dependencies | `SubtitleDownloader.dll` 3.1.4, `MediaInfo.Wrapper.dll` (added to `%Plugins%\Windows`) |
