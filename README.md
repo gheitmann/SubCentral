@@ -15,10 +15,10 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 | Item | Value |
 |---|---|
 | Version | **1.2.10.999** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
-| Package | `dist/SubCentral-1.2.9.999-MP139.mpe1` - 68 payload files, 2.78 MB |
+| Package | `dist/SubCentral-1.2.10.999-MP139.mpe1` - 68 payload files, 2.78 MB |
 | Plugin | `%Plugins%\Windows\SubCentral.dll` (AnyCPU, ILMerge of SubCentral + NLog 3.1.0 with `/internalize`) |
 | Dependencies | `SubtitleDownloader.dll` 3.1.4, `MediaInfo.Wrapper.dll` (added to `%Plugins%\Windows`) |
-| Subtitle providers | 11 files in `%Base%\SubtitleDownloaders` (ItalianSubs, SeriesSub, SousTitresEu, Sratim, SubsCenterOrg, Subsfactory, Titlovi.com, TitulkyCom) |
+| Subtitle providers | 11 files in `%Plugins%\Windows\SubtitleDownloaders` (ItalianSubs, SeriesSub, SousTitresEu, Sratim, SubsCenterOrg, Subsfactory, Titlovi.com, TitulkyCom) |
 | Skin files | Titan (9 files), Default and DefaultWide (16 files each), 10 languages, 2 thumbs |
 
 ## What the port changes
