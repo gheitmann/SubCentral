@@ -1,0 +1,186 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- SubCentral translation file -->
+<!-- English (US) r165 vs francais 01052011-->
+<!-- Last Updated: 05 octobre 2010 -->
+<!-- Note: English is the fallback for any strings not found in other languages  -->
+<resources>
+        <!-- # -->
+
+        <!-- A -->
+        <string name="AllProviders">Tous les sites</string>
+        <string name="AllEnabledProviders">Tous des sites autorisés</string>
+        <string name="About">A propos</string>
+        <string name="AllSubtitlesDownloaded">Tous ({0}) les sous-titres sont téléchargés!</string>
+        <string name="AllSubtitlesCanceledDownload">Abandon du téléchargement de(s) ({0}) sous-titre(s)!</string>
+        <string name="All">Tout</string>
+        <string name="AllSubtitlesDeleted">Tous ({0}) les sous-titres sont effacés!</string>
+        <string name="AboutText">SubCentral is a standalone subtitles plug-in for the MediaPortal HTPC application. The purpose of the plug-in is to allow user to search and download subtitles for movies or TV shows managed by popular Moving Pictures and MP-TVSeries plug-ins. It also has the interfaces to allow easy implementation and integration in any other plug-in.
+Best way to use the plug-in is by opening Moving Pictures or MP-TVSeries plug-in, browsing to movie/TV show and selecting 'Get subtitles' item. For Moving Pictures (supported version is 1.0.3 or higher), that item is usually in the menu or it's a separate button on details screen (depending on the skin). For TVSeries (supported version is 2.6.0 or higher), you should open context menu for the episode, select 'Download...' and then 'Retrieve subtitle'. If you wish, there is a possibility to modify search data SubCentral grabs from the plug-ins for more customized search.
+If plug-in is opened from home screen (like currently), manual search is possible, where you can create your own search queries (for movies or TV shows).
+To choose languages for subtitle search, use the menu item. Please use the MediaPortal configuration to setup the plug-in more thoroughly (selecting, reordering and renaming groups/providers, selecting and ordering languages and managing of the download folders).
+After the search is done, you can sort the results using the menu item and of course, download the subtitles.
+For more information, visit us on our Google Code SubCentral project page!
+</string>
+
+        <!-- B -->
+        <string name="Back">Retour</string>
+
+        <!-- C -->
+        <string name="CannotLoadSkin">Impossible de charger le skin\nfichier pour SubCentral!</string>
+        <string name="Cancel">Abandonner</string>
+        <string name="Confirm">Confirmer</string>
+        <string name="ClearFiles">Effacer les fichiers</string>
+        <string name="ClearMedia">Effacer les médias</string>
+        <string name="CanceledDownload">Téléchargement annulé!</string>
+        <string name="ContextMenu">Menu contextuel</string>
+        <string name="CannotUseManualSearch">Impossible de démarrer la recherche manuelle car  no\nle dossier de téléchargement n'existe pas.\nSVP, utiliser le menu configuration pour ajouter un dossier..</string>
+        <string name="CannotClearMedia">Impossible d'effacer les fichiers  Médias, car no\nle dossier de téléchargement n'existe pas.\nSVP, utiliser le menu configuration pour ajouter un dossier.</string>
+        <string name="Completed">Terminé</string>
+
+        <!-- D -->
+        <string name="DefaultFor">Défaut pour: {0}</string>
+        <string name="DownloadFoderDoesNotExistCreate">le dossier de téléchargement n'existe pas.\nLe créér ?</string>
+        <string name="Download">Télécharger</string>
+        <string name="DownloadTo">Télécharger de...</string>
+        <string name="DefaultFolderNotWritable">Le dossier par défaut {0} n'est pas accessible en écriture! SVP, sélectionner un dossier.</string>
+        <string name="DefaultDownloadFoderDoesNotExistCreate">Le dossier de téléchargement par défaut:\n{0}\nn'existe pas.\nLe créer?</string>
+        <string name="Default">Par défaut</string>
+        <string name="DeleteSubtitles">Effacer le(s) sous-titre(s)</string>
+
+        <!-- E -->
+        <string name="Error">Erreur</string>
+        <string name="ExternalPlugin">Plugin externe</string>
+        <string name="ErrorWhileDownloadingSubtitles">Erreur(s) lors du chargement des sous-titres!</string>
+        <string name="ErrorWhileDownloadingSubtitlesWithReason">Erreur lors du chargement des sous-titres: {0}</string>
+        <string name="ErrorWhileRetrievingSubtitles">Erreur lors de la récupération des sous-titres!</string>
+        <string name="ErrorWhileCreatingDirectory">Erreur lors de la création d'un répertoire!</string>
+
+        <!-- F -->
+        <string name="FoundSubtitles">Sous-titres trouvés</string>
+        <string name="From">De : {0}</string>
+
+        <!-- G -->
+        <string name="GroupS">Groupe(s)</string>
+        <string name="GroupProviderDefault">Groupe(s)/Site(s) par défaut</string>
+
+        <!-- H -->
+
+        <!-- I -->
+        <string name="Initializing">Initialisation</string>
+        <string name="IMDbID">ID de IMDb: {0}</string>
+
+        <!-- L -->
+        <string name="Languages">Langues</string>
+        <string name="Language">Langue</string>
+        <string name="Local">Local (dans les dossiers des médias)</string>
+
+        <!-- M -->
+        <string name="Movies">Films</string>
+        <string name="ManualSearch">Recherche manuelle</string>
+        <string name="ModifySearch">Modifier la recherche</string>
+        <string name="MediaFilesDifferFromSubtitleFiles">Le nombre de fichiers média diffère du nombre de sous-titres. Erreur dans les sous-titres?</string>
+        <string name="MovieIMDb">Film (IMDb)</string>
+        <string name="Movie">Film</string>
+        <string name="MediaNoSubtitles">Impossible de trouver un sous-titre pour les médias!</string>
+        <string name="MediaOnlyInternalSubtitles">Un sous-titre integré dans le média existe!</string>
+        <string name="MediaWrongMarkHasSubtitles">Le média {0} a noté le sous-titres comme disponible\nmais il n'existe pas. Souhaitez-vous corriger\nen le notant comme indisponible?</string>
+        <string name="MediaMaybeInternalSubtitles">(un sous-titre intégré pourrait être présent)</string>
+        <string name="MediaHasSubtitles">Le média a déjà un sous-titre. Si vous souhaitez le supprimer, utiliser le menu contextuel.</string>
+        <string name="MediaNoMoreSubtitles">">Impossible de trouver un sous-titre pour le média.\nSouhaitez-vous rechercher des sous-titres disponibles sur le(s) site(s)  ({0})?</string>
+        <string name="MediaWrongMarkNoSubtitles">Le média {0} a noté le\nsous-titre comme indisponible mais il existe. Souhaitez-vous corriger cette situation et\nle noter comme disponible?</string>
+
+        <!-- N -->
+        <string name="NewGroup">New group</string>
+        <string name="NoResultsFound">Aucun résultat trouvé</string>
+        <string name="NoSubtitlesFound">Aucun sous-titre trouvé</string>
+        <string name="NoDownloadFolders">Il n'existe aucun dossier de téléchargement pour ce média.</string>
+        <string name="NotEnoughDataForSearch">Données insuffisantes pour une recherche de sous-titres</string>
+        <string name="Name">Nom</string>
+        <string name="NoSorting">Pas de tri</string>
+        <string name="NoSubtitlesDelete">Aucun sous-titre trouvé à supprimer.</string>
+        <string name="NoSubtitlesDownloaded">Aucun sous-titre téléchargé!</string>
+        <string name="NoSubtitlesDownloadedWithReason">Aucun sous-titre téléchargé: {0}</string>
+        <string name="NoSubtitlesInChosen">La recherche est infructueuse. Problème de Serveur?</string>
+
+        <!-- O -->
+        <string name="OKSearch">OK/Recherche</string>
+        <string name="OK">OK</string>
+
+        <!-- P -->
+        <string name="ProviderS">Site(s)</string>
+
+        <!-- Q -->
+        <string name="QueryingProviders">Requête vers les sites</string>
+
+        <!-- R -->
+        <string name="Revert">Revenir</string>
+
+        <!-- S -->
+        <string name="Search">Recherche</string>
+        <string name="SubtitleDownloaderUnavailable"> SubtitleDownloader.dll présente?</string>
+        <string name="SubtitleSearch">Recherche de sous-titres</string>
+        <string name="SearchingSubtitles">Recherche de sous-titres...</string>
+        <string name="SelectLanguages">Sélectionnez les langues</string>
+        <string name="SubtitlesExist">Un sous-titre est présent.\nEcraser le sous-titre existant?</string>
+        <string name="SubtitlesDownloaded">Sous-titre(s) téléchargé(s)!</string>
+        <string name="SelectDownloadFolder">Sélectionner le dossier de téléchargement</string>
+        <string name="SubtitleS">Sous-titres(s)</string>
+        <string name="Subtitle">Sous-titre</string>
+        <string name="Subtitles">Sous-titres</string>
+        <string name="SubtitlesDownloadedCount">{0} sous-titre(s) téléchargé(s)</string>
+        <string name="SubtitlesDownloadErrorCount">{0} sous-titre(s) non téléchargé(s)</string>
+        <string name="SubtitlesDownloadCanceledCount">{0} sous-titre(s)  annulé(s)</string>
+        <string name="SelectFileForSubtitle">Sélectionnez le fichier média pour '{0}'</string>
+        <string name="SearchType">Type de recherche: {0}</string>
+        <string name="SiteDoesNotSupportIMDbIDSearch">Le site n'accepte pas l'ID IMDb recherche!</string>
+        <string name="SiteDoesNotSupportMovieSearch">Le site n'accepte pas la recherche de film!</string>
+        <string name="SiteDoesNotSupportTVShowSearch">Le site n'accepte pas la recherche de show TV!</string>
+        <string name="Sorting">Tri</string>
+        <string name="Sort">Tri</string>
+        <string name="SortBy">Tri par : {0}</string>
+        <string name="SortByLanguage">Tri en fonction de la langue du sous-titre</string>
+        <string name="SortByName">Tri en fonction de l'intitulé du sous-titre</string>
+        <string name="SubtitleFilesToDelete">Sous-titre à supprimer</string>
+        <string name="SortByMediaTags">Tri en fonction des tags média (si possible)</string>
+        <string name="SelectSubtitleForFile">Sélectionnez le sous-titre pour '{0}'</string>
+
+        <string name="SkinTranslationFrom">De</string>
+        <string name="SkinTranslationSearchType">Type de recherche</string>
+        <string name="SkinTranslationMediaFiles">Les fichiers multimédias</string>
+        <string name="SkinTranslationDownloadFolder">Dossier de téléchargement</string>
+        <string name="SkinTranslationSearchData">Recherche des données</string>
+        <string name="SkinTranslationIMDbID">ID IMDb</string>
+        <string name="SkinTranslationTitle">Titre</string>
+        <string name="SkinTranslationYear">Année</string>
+        <string name="SkinTranslationSeason">Saison</string>
+        <string name="SkinTranslationEpisode">Episode</string>
+        <string name="SkinTranslationMovie">Film</string>
+        <string name="SkinTranslationTVShow">Série</string>
+        <string name="SkinTranslationMediaTags">Tags Media</string>
+        <string name="SkinTranslationAbsoluteNumbering">Numérotation absolue</string>
+
+        <!-- T -->
+        <string name="TVShows">Séries</string>
+        <string name="TVShow">Série</string>
+        <string name="TimedOutWhileRetrievingSubtitles">délai dépassé pour la récupération des sous-titres!</string>
+        <string name="TooManySubtitles"> Trop de sous-titres</string>
+        <string name="TooManySubtitlesQuestion">La requête renvoit {0} sous-titre(s).\nSouhaitez-vous le(s) télécharger?</string>
+
+        <!-- U -->
+        <string name="UnableToImportDataFrom">Impossible d'importer des données\nde {0}.</string>
+        <string name="UnableToLoadSubtitleDownloader">Impossible de charger la dll SubtitleDownloader!</string>
+        <string name="UnableToDeleteSubtitleFile">Impossible de supprimer le sous-titre!</string>
+        <string name="UnableToDeleteSubtitleFiles">Impossible de supprimer les sous-titres:</string>
+
+        <!-- V -->
+
+        <!-- W -->
+        <string name="Warning">Attention</string>
+        <string name="WrongFormatIMDbID">Erreur dans le format pour l'ID de IMDb (ttNNNNNNN)!</string>
+        <string name="WrongFormatYear">Erreur dans le format pour l'année (1900 - {0})!</string>
+        <string name="WrongFormatSeasonEpisode">{0} doit être numérique et supérieur à 0!</string>
+
+        <!-- Y -->
+        <string name="PleaseSelectLanguages">Vous devez sélectionner au moins une\nlangue!</string>
+
+</resources>

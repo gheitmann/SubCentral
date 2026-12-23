@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- SubCentral translation file -->
+<!-- Dutch -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 7. october 2010 -->
+<resources>
+  <!-- # -->
+
+  <!-- A -->
+  <string name="AllProviders">Alle providers</string>
+  <string name="AllEnabledProviders">Alle gekozen providers</string>
+  <string name="About">Over</string>
+  <string name="AllSubtitlesDownloaded">Alle ({0}) ondertitelingen gedownloaded.</string>
+  <string name="AllSubtitlesCanceledDownload">Alle ({0}) ondertiteldownloads geannuleerd.</string>
+  <string name="All">Alle</string>
+  <string name="AllSubtitlesDeleted">Alle ({0}) ondertitelingen verwijderd.</string>
+  <string name="AboutText">
+    SubCentral is een standalone ondertitelplug-in voor de HTPC-applicatie MediaPortal. Het doel van de plug-in is om de gebruiker de mogelijkheid te geven om ondertitelingen te zoeken en te downloaden voor films en TV-series welke worden beheerd middels de MovingPictures en MP-TVSeries plug-ins. Het biedt ook een eenvoudige interface die het mogelijk maakt op in andere toepassingen en plug-ins te worden gebruikt.
+    De beste manier om deze plugin te gebruiken is door naar de MovingPictures of MPTVSeries plugin te navigeren en daar te kiezen voor 'Download ondertitelingen'. Bij MovingPictures (vereist is versie 1.0.3 of nieuwer), zal deze optie, afhankelijk van de gebruikte skin, zijn terug te vinden in het scherm of een menu. Bij MP-TVSeries (vereiste is versie 2.6.0 of nieuwer) is in het contextmenu de optie 'Download...' te vinden en vervolgens 'Ophalen ondertitel'. Indien gewenst kunnen de zoekopdrachten van deze plugin worden aangepast om zo eigen zoekopdrachten en websites te ondersteunen.
+    Wanneer de plugin wordt gestart vanuit het Home Screen (zoals momenteel het geval is), is het mogelijk een handmatige zoekactie uit te voeren. Daarmee kan de gebruiker zijn eigen aangepaste zoekopdrachten uitvoeren voor de films of TV-series.
+    Om de taal in te stellen waarin de ondertitelingen moeten worden gezocht moet het menu gebruikt worden. Gebruik de MediaPortal Configuratie om geavanceerde instellingen te wijzigen (selecteren, sorteren en hernoemen van groepen/provider, selecteren en sorteren van talen en het kiezen van de downloadlocatie).
+    Wanneer de zoekopdracht is uitgevoerd kunnen de resultaten via het menu worden gesorteerd en uiteraard worden gedownload.
+    Bezoek onze Google Code SubCentral projectpagina voor meer informatie!
+  </string>
+
+  <!-- B -->
+  <string name="Back">Terug</string>
+
+  <!-- C -->
+  <string name="CannotLoadSkin">Het laden van het skinbestand \nvoor SubCentral is niet gelukt.</string>
+  <string name="Cancel">Annuleren</string>
+  <string name="Confirm">Bevestigen</string>
+  <string name="ClearFiles">Leeg bestanden</string>
+  <string name="ClearMedia">Leeg media</string>
+  <string name="CanceledDownload">Download geannuleerd.</string>
+  <string name="ContextMenu">Contextmenu</string>
+  <string name="CannotUseManualSearch">Handmatig zoeken niet mogelijk omdat er \ngeen downloadmappen zijn ingesteld.\nGebruik de configuratie om deze in te stellen.</string>
+  <string name="CannotClearMedia">Mediabestanden legen niet mogelijk omdat er \ngeen downloadmappen zijn ingesteld.\nGebruik de configuratie om deze in te stellen.</string>
+  <string name="Completed">Voltooid</string>
+
+  <!-- D -->
+  <string name="DefaultFor">Standaard voor: {0}</string>
+  <string name="DownloadFoderDoesNotExistCreate">Downloadmap bestaat niet.\nAanmaken?</string>
+  <string name="Download">Download</string>
+  <string name="DownloadTo">Download naar...</string>
+  <string name="DefaultFolderInaccessible">Standaard download map ({0}) is niet toegankelijk! Selecteer een andere map.</string>
+  <string name="DefaultmapNotWritable">Standaardmap {0} is niet beschrijfbaar! Maak een andere aan.</string>
+  <string name="DefaultDownloadFoderDoesNotExistCreate">Standaard downloadmap:\n{0}\nbestaat niet.\nAanmaken?</string>
+  <string name="Default">Standaard</string>
+  <string name="DeleteSubtitles">Verwijder ondertitelingen</string>
+  <string name="Done">Klaar</string>
+
+
+  <!-- E -->
+  <string name="Error">Fout</string>
+  <string name="ExternalPlugin">Externe plugin</string>
+  <string name="ErrorWhileDownloadingSubtitles">Fout(en) bij het downloaden van ondertitelingen!</string>
+  <string name="ErrorWhileDownloadingSubtitles">Fout(en) bij het downloading van ondertitelingen!</string>
+  <string name="ErrorWhileDownloadingSubtitlesWithReason">Fout bij het downloading van ondertitelingen: {0}</string>
+  <string name="ErrorWhileRetrievingSubtitles">Fout(en) bij het ophalen van ondertitelingen!</string>
+  <string name="ErrorWhileCreatingDirectory">Fout(en) bij het aanmaken van een map.</string>
+
+  <!-- F -->
+  <string name="FoundSubtitles">Ondertitelingen gevonden</string>
+  <string name="From">Van: {0}</string>
+  <string name="Finishing">Afronden...</string>
+
+  <!-- G -->
+  <string name="GroupS">Groep(en)</string>
+  <string name="GroupProviderDefault">Standaard Groep/Provider</string>
+
+  <!-- H -->
+
+  <!-- I -->
+  <string name="Initializing">Initialiseren</string>
+  <string name="IMDbID">IMDb ID: {0}</string>
+
+  <!-- L -->
+  <string name="Languages">Talen</string>
+  <string name="Language">Taal</string>
+  <string name="Local">Lokaal (in mediamappen)</string>
+
+  <!-- M -->
+  <string name="Movies">Films</string>
+  <string name="ManualSearch">Handmatig zoeken</string>
+  <string name="ModifySearch">Wijzig zoekopdracht</string>
+  <string name="MediaFilesDifferFromSubtitleFiles">Het mediabestand verschilt van de ondertiteling. Verkeerde ondertiteling?</string>
+  <string name="MovieIMDb">Films (IMDb)</string>
+  <string name="Movie">Film</string>
+  <string name="MediaNoSubtitles">Geen ondertiteling gevonden voor dit mediabestand.</string>
+  <string name="MediaOnlyInternalSubtitles">Slechts interne ondertitelingen gevonden voor dit media.</string>
+  <string name="MediaWrongMarkHasSubtitles">Voor bestand {0} zouden ondertitelingen \nbeschikbaar zijn.\nEr zijn echter geen ondertitelingen gevonden.\nWil je markeren dat voor dit bestand\ntoch geen ondertitelingen beschikbaar zijn?</string>
+  <string name="MediaMaybeInternalSubtitles">(Mogelijk bevat het bestand interne ondertiteling.)</string>
+  <string name="MediaHasSubtitles">Mediabestand heeft al ondertiteling. Verwijderd desgewenst de ondertiteling.</string>
+  <string name="MediaNoMoreSubtitles">Geen ondertiteling meer gevonden voor dit mediabestand.\nWil je instellen dat de ondertiteling niet beschikbaar\nis bij provider ({0})?</string>
+  <string name="MediaWrongMarkNoSubtitles">Voor bestand {0} zou geen \nondertitelingen beschikbaar zijn.\nEr zijn echter wel ondertitelingen gevonden.\nWil je markeren dat voor dit bestand\ntoch wel ondertitelingen beschikbaar zijn?</string>
+  <string name="MultiSelectDialog">Multi-Select Dialoog</string>
+
+  <!-- N -->
+  <string name="NewGroup">Nieuwe groep</string>
+  <string name="NoResultsFound">Geen resultaten</string>
+  <string name="NoSubtitlesnFound">Geen ondertitelingen gevonden</string>
+  <string name="NoDownloadFolders">Geen geldige downloadmappen voor deze media gevonden.</string>
+  <string name="NotEnoughDataForSearch">Niet genoeg informatie om ondertitelingen te zoeken.</string>
+  <string name="Name">Naam</string>
+  <string name="NoSorting">Geen sortering</string>
+  <string name="NoSubtitlesDelete">Geen ondertiteling gevonden om te verwijderen.</string>
+  <string name="NoSubtitlesDownloaded">Geen ondertitelingen gedownload!</string>
+  <string name="NoSubtitlesDownloadedWithReason">Geen ondertitelingen gedownload: {0}</string>
+  <string name="NoSubtitlesInChosen">Kon geen ondertitelingen vinden. Server fout?</string>
+
+  <!-- O -->
+  <string name="OKSearch">OK/Zoeken</string>
+  <string name="OK">OK</string>
+
+  <!-- P -->
+  <string name="ProviderS">Provider(s)</string>
+
+  <!-- Q -->
+  <string name="QueryingProviders">Raadplegen providers</string>
+
+  <!-- R -->
+  <string name="Revert">Terugdraaien</string>
+
+  <!-- S -->
+  <string name="Search">Zoeken</string>
+  <string name="SubtitlelDownloaderUnavailable">Is SubtitleDownloader.dll beschikbaar?</string>
+  <string name="Subtitlesearch">Ondertitelingen zoeken</string>
+  <string name="SearchingSubtitles">Zoeken naar ondertitelingen...</string>
+  <string name="SelectTaals">Kies een taal</string>
+  <string name="SubtitlesExist">Ondertitelingsbestand bestaat reeds.\nBestaand bestand overschrijven?</string>
+  <string name="SubtitlesDownloaded">Ondertitelingen gedownloaded!</string>
+  <string name="SelectDownloadmap">Kies downloadmap</string>
+  <string name="SubtitleS">Ondertitel(s)</string>
+  <string name="Subtitle">Ondertitel</string>
+  <string name="Subtitles">ondertitelingen</string>
+  <string name="SubtitlesDownloadedCount">{0} ondertitelingen gedownload</string>
+  <string name="SubtitlesDownloadErrorCount">{0} ondertiteldownloads mislukt.</string>
+  <string name="SubtitlesDownloadCanceledCount">{0} ondertiteldownloads geannuleerd.</string>
+  <string name="SelectFileForSubtitle">Kies mediabestand voor '{0}'</string>
+  <string name="SearchType">Zoekmethode: {0}</string>
+  <string name="SiteDoesNotSupportIMDbIDSearch">Site ondersteunt IMDb ID niet!</string>
+  <string name="SiteDoesNotSupportMovieSearch">Site ondersteunt Filmtitels niet!</string>
+  <string name="SiteDoesNotSupportTVShowSearch">Site ondersteunt TV-serienamen niet!</string>
+  <string name="Sorting">Sorteren</string>
+  <string name="Sort">Sorteer</string>
+  <string name="SortBy">Sorteer op: {0}</string>
+  <string name="SortByTaal">Sorteer op taal</string>
+  <string name="SortByName">Sorteer op naam</string>
+  <string name="SubtitleFilesToDelete">Ondertiteingsbestanden om te verwijderen</string>
+  <string name="SortByMediaTags">Sorteer op mediatags (indien mogelijk)</string>
+  <string name="SelectSubtitleForFile">Selecteer ondertiteling voor '{0}'</string>
+
+  <string name="SkinTranslationFrom">Van</string>
+  <string name="SkinTranslationSearchType">Zoekmethode</string>
+  <string name="SkinTranslationMediaFiles">Mediabestanden</string>
+  <string name="SkinTranslationDownloadmap">Downloadmap</string>
+  <string name="SkinTranslationSearchData">Zoekgegevens</string>
+  <string name="SkinTranslationIMDbID">IMDb ID</string>
+  <string name="SkinTranslationTitle">Titel</string>
+  <string name="SkinTranslationYear">Jaar</string>
+  <string name="SkinTranslationSeason">Seizoen</string>
+  <string name="SkinTranslationEpisode">Aflevering</string>
+  <string name="SkinTranslationMovie">Film</string>
+  <string name="SkinTranslationTVShow">TV-serie</string>
+  <string name="SkinTranslationMediaTags">Mediatags</string>
+  <string name="SkinTranslationAbsoluteNumbering">Absolute nummering</string>
+
+  <!-- T -->
+  <string name="TVShows">TV-series</string>
+  <string name="TVShow">TV-serie</string>
+  <string name="TimedOutWhileRetrievingSubtitles">Time out tijdens het ophalen van ondertitelingen!</string>
+  <string name="TooManySubtitles">(Te) veel ondertitelingen</string>
+  <string name="TooManySubtitlesQuestion">Gevraagde item heeft {0} ondertitelingen.\nwil je ze allemaal downloaden?</string>
+
+  <!-- U -->
+  <string name="UnableToImportDataFrom">Data importeren van \n{0} niet mogelijk.</string>
+  <string name="UnableToLoadSubtitleDownloader">Laden van de SubtitleDownloader bibliotheek is niet mogelijk.</string>
+  <string name="UnableToDeleteSubtitleFile">Verwijderen van de ondertiteling niet mogelijk.</string>
+  <string name="UnableToDeleteSubtitlesFiles">Verwijderen van deze ondertitelingen niet mogelijk:</string>
+
+  <!-- V -->
+
+  <!-- W -->
+  <string name="Warning">Waarschuwing</string>
+  <string name="WrongFormatIMDbID">Verkeerd format voor IMDb ID (ttNNNNNNN).</string>
+  <string name="WrongFormatYear">Verkeerd formaat voor het jaartal (1900 - {0}).</string>
+  <string name="WrongFormatSeasonEpisode">{0} moet een numeriek invoer zijn en groter dan 0.</string>
+
+  <!-- Y -->
+  <string name="PleaseSelectLanguanges">Selecteer tenminste\n een taal.</string>
+
+</resources>

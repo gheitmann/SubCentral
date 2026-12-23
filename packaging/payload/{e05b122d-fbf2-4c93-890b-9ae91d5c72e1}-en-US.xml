@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- SubCentral translation file -->
+<!-- English (US) -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 6. october 2010 -->
+<resources>
+	<!-- # -->
+
+	<!-- A -->
+	<string name="AllProviders">All providers</string>
+	<string name="AllEnabledProviders">All enabled providers</string>
+	<string name="About">About</string>
+	<string name="AllSubtitlesDownloaded">All ({0}) subtitles downloaded!</string>
+	<string name="AllSubtitlesCanceledDownload">All ({0}) subtitles canceled download!</string>
+	<string name="All">All</string>
+	<string name="AllSubtitlesDeleted">All ({0}) subtitles deleted!</string>
+	<string name="AboutText">SubCentral is a standalone subtitles plug-in for the MediaPortal HTPC application. The purpose of the plug-in is to allow user to search and download subtitles for movies or TV shows managed by popular Moving Pictures and MP-TVSeries plug-ins. It also has the interfaces to allow easy implementation and integration in any other plug-in.
+Best way to use the plug-in is by opening Moving Pictures or MP-TVSeries plug-in, browsing to movie/TV show and selecting 'Get subtitles' item. For Moving Pictures (supported version is 1.0.3 or higher), that item is usually in the menu or it's a separate button on details screen (depending on the skin). For TVSeries (supported version is 2.6.0 or higher), you should open context menu for the episode, select 'Download...' and then 'Retrieve subtitle'. If you wish, there is a possibility to modify search data SubCentral grabs from the plug-ins for more customized search.
+If plug-in is opened from home screen (like currently), manual search is possible, where you can create your own search queries (for movies or TV shows).
+To choose languages for subtitle search, use the menu item. Please use the MediaPortal configuration to setup the plug-in more thoroughly (selecting, reordering and renaming groups/providers, selecting and ordering languages and managing of the download folders).
+After the search is done, you can sort the results using the menu item and of course, download the subtitles.
+If you find the plugin useful, you can support the development by donating via PayPal. For more information about project, visit us on MediaPortal forums or on our Google Code page!
+</string>
+
+	<!-- B -->
+	<string name="Back">Back</string>
+
+	<!-- C -->
+	<string name="CannotLoadSkin">Could not load the skin\nfile for SubCentral!</string>
+	<string name="Cancel">Cancel</string>
+	<string name="Confirm">Confirm</string>
+	<string name="ClearFiles">Clear files</string>
+	<string name="ClearMedia">Clear media</string>
+	<string name="CanceledDownload">Canceled download!</string>
+	<string name="ContextMenu">Context menu</string>
+	<string name="CannotUseManualSearch">Cannot start manual search because no\nabsolute download folders are defined.\nPlease use configuration to add some.</string>
+	<string name="CannotClearMedia">Cannot clear media files because no\nabsolute download folders are defined.\nPlease use configuration to add some.</string>
+	<string name="Completed">Completed</string>
+
+	<!-- D -->
+	<string name="DefaultFor">Default for: {0}</string>
+	<string name="DownloadFoderDoesNotExistCreate">Download folder does not exist.\nCreate it?</string>
+	<string name="Download">Download</string>
+	<string name="DownloadTo">Download to...</string>
+	<string name="DefaultFolderInaccessible">Default download folder ({0}) is inaccessible! Please select another one.</string>
+	<string name="DefaultFolderNotWritable">Default download folder ({0}) is not writable! Please select another one.</string>
+	<string name="DefaultDownloadFoderDoesNotExistCreate">Default download folder:\n{0}\ndoes not exist.\nCreate it?</string>
+	<string name="Default">Default</string>
+	<string name="DeleteSubtitles">Delete subtitles</string>
+	<string name="Done">Done</string>
+
+	<!-- E -->
+	<string name="Error">Error</string>
+	<string name="ExternalPlugin">external plugin</string>
+	<string name="ErrorWhileDownloadingSubtitles">Error(s) downloading subtitles!</string>
+	<string name="ErrorWhileDownloadingSubtitlesWithReason">Error downloading subtitles: {0}</string>
+	<string name="ErrorWhileRetrievingSubtitles">Error retrieving subtitles!</string>
+	<string name="ErrorWhileRetrievingSubtitlesWithReason">Error retrieving subtitles: {0}</string>
+	<string name="ErrorWhileCreatingDirectory">Error creating directory!</string>
+
+	<!-- F -->
+	<string name="FoundSubtitles">Found subtitles</string>
+	<string name="From">From: {0}</string>
+	<string name="Finishing">Finishing...</string>
+
+	<!-- G -->
+	<string name="GroupS">Group(s)</string>
+	<string name="GroupProviderDefault">Group/Provider default</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string name="Initializing">Initializing</string>
+	<string name="IMDbID">IMDb ID: {0}</string>
+
+	<!-- L -->
+	<string name="Languages">Languages</string>
+	<string name="Language">Language</string>
+	<string name="Local">Local (in media folders)</string>
+
+	<!-- M -->
+	<string name="Movies">Movies</string>
+	<string name="ManualSearch">Manual search</string>
+	<string name="ModifySearch">Modify search</string>
+	<string name="MediaFilesDifferFromSubtitleFiles">Media files count differs from subtitle files count. Wrong subtitles?</string>
+	<string name="MovieIMDb">Movie (IMDb)</string>
+	<string name="Movie">Movie</string>
+	<string name="MediaNoSubtitles">Unable to find any subtitles for media!</string>
+	<string name="MediaOnlyInternalSubtitles">Only embedded (internal) subtitles found for media!</string>
+	<string name="MediaWrongMarkHasSubtitles">Media from {0} is marked with subtitles available\nbut I was unable to find any. Would you like to\ncorrect that and set subtitles unavailable?</string>
+	<string name="MediaMaybeInternalSubtitles">(could still have embedded (internal) subtitles)</string>
+	<string name="MediaHasSubtitles">Media already has subtitles. If you'd like to delete them use the menu button.</string>
+	<string name="MediaNoMoreSubtitles">Unable to find any more subtitles for media.\nWould you like to set subtitles unavailable\nin the provider ({0})?</string>
+	<string name="MediaWrongMarkNoSubtitles">Media from {0} is marked with\nsubtitles unavailable but I was able to\nfind them. Would you like to correct that and\nset subtitles available?</string>
+	<string name="MultiSelectDialog">Multi-Select Dialog</string>
+
+	<!-- N -->
+	<string name="NewGroup">New group</string>
+	<string name="NoResultsFound">No results found</string>
+	<string name="NoSubtitlesFound">No subtitles found</string>
+	<string name="NoDownloadFolders">No valid download folders for this media were found.</string>
+	<string name="NotEnoughDataForSearch">Not enough data for subtitle search</string>
+	<string name="Name">Name</string>
+	<string name="NoSorting">No sorting</string>
+	<string name="NoSubtitlesDelete">No subtitle files found to delete.</string>
+	<string name="NoSubtitlesDownloaded">No subtitles downloaded!</string>
+	<string name="NoSubtitlesDownloadedWithReason">No subtitles downloaded: {0}</string>
+	<string name="NoSubtitlesInChosen">Couldn't find any subtitles in requested subtitle item. Server error?</string>
+
+	<!-- O -->
+	<string name="OKSearch">OK/Search</string>
+	<string name="OK">OK</string>
+
+	<!-- P -->
+	<string name="ProviderS">Provider(s)</string>
+
+	<!-- Q -->
+	<string name="QueryingProviders">Querying providers</string>
+
+	<!-- R -->
+	<string name="Revert">Revert</string>
+
+	<!-- S -->
+	<string name="Search">Search</string>
+	<string name="SubtitleDownloaderUnavailable">Is SubtitleDownloader.dll available?</string>
+	<string name="SubtitleSearch">Subtitle search</string>
+	<string name="SearchingSubtitles">Searching subtitles...</string>
+	<string name="SelectLanguages">Select languages</string>
+	<string name="SubtitlesExist">Subtitle file already exists.\nOverwrite existing subtitle?</string>
+	<string name="SubtitlesDownloaded">Subtitles downloaded!</string>
+	<string name="SelectDownloadFolder">Select download folder</string>
+	<string name="SubtitleS">Subtitle(s)</string>
+	<string name="Subtitle">Subtitle</string>
+	<string name="Subtitles">Subtitles</string>
+	<string name="SubtitlesDownloadedCount">{0} subtitles downloaded</string>
+	<string name="SubtitlesDownloadErrorCount">{0} subtitles failed to download</string>
+	<string name="SubtitlesDownloadCanceledCount">{0} subtitles canceled download</string>
+	<string name="SelectFileForSubtitle">Select media file for '{0}'</string>
+	<string name="SearchType">Search type: {0}</string>
+	<string name="SiteDoesNotSupportIMDbIDSearch">Site does not support IMDb ID search!</string>
+	<string name="SiteDoesNotSupportMovieSearch">Site does not support movie search!</string>
+	<string name="SiteDoesNotSupportTVShowSearch">Site does not support TV show search!</string>
+	<string name="Sorting">Sorting</string>
+	<string name="Sort">Sort</string>
+	<string name="SortBy">Sort by: {0}</string>
+	<string name="SortByLanguage">Sort by subtitle language</string>
+	<string name="SortByName">Sort by subtitle name</string>
+	<string name="SubtitleFilesToDelete">Subtitle files to delete</string>
+	<string name="SortByMediaTags">Sort by media tags (if possible)</string>
+	<string name="SelectSubtitleForFile">Select subtitle for '{0}'</string>
+
+	<string name="SkinTranslationFrom">From</string>
+	<string name="SkinTranslationSearchType">Search type</string>
+	<string name="SkinTranslationMediaFiles">Media files</string>
+	<string name="SkinTranslationDownloadFolder">Download folder</string>
+	<string name="SkinTranslationSearchData">Search data</string>
+	<string name="SkinTranslationIMDbID">IMDb ID</string>
+	<string name="SkinTranslationTitle">Title</string>
+	<string name="SkinTranslationYear">Year</string>
+	<string name="SkinTranslationSeason">Season</string>
+	<string name="SkinTranslationEpisode">Episode</string>
+	<string name="SkinTranslationMovie">Movie</string>
+	<string name="SkinTranslationTVShow">TV show</string>
+	<string name="SkinTranslationMediaTags">Media tags</string>
+	<string name="SkinTranslationAbsoluteNumbering">Absolute numbering</string>
+
+	<!-- T -->
+	<string name="TVShows">TV shows</string>
+	<string name="TVShow">TV show</string>
+	<string name="TimedOutWhileRetrievingSubtitles">Time out retrieving subtitles!</string>
+	<string name="TooManySubtitles">(Too) many subtitles</string>
+	<string name="TooManySubtitlesQuestion">Requested subtitle item has {0} subtitles.\nWould you like to download all of them?</string>
+
+	<!-- U -->
+	<string name="UnableToImportDataFrom">Unable to import data\nfrom {0}.</string>
+	<string name="UnableToLoadSubtitleDownloader">Unable to load SubtitleDownloader library!</string>
+	<string name="UnableToDeleteSubtitleFile">Unable to delete subtitle file!</string>
+	<string name="UnableToDeleteSubtitleFiles">Unable to delete subtitle files:</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string name="Warning">Warning</string>
+	<string name="WrongFormatIMDbID">Wrong format for IMDb ID (ttNNNNNNN)!</string>
+	<string name="WrongFormatYear">Wrong format for year (1900 - {0})!</string>
+	<string name="WrongFormatSeasonEpisode">{0} must be numeric and greater than 0!</string>
+
+	<!-- Y -->
+	<string name="PleaseSelectLanguages">You have to select at least one\nlanguage!</string>
+
+</resources>

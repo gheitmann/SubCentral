@@ -1,0 +1,187 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- SubCentral translation file -->
+<!-- Finnish -->
+<!-- Last Updated 12th May 2011 -->
+<resources>
+	<!-- # -->
+
+	<!-- A -->
+	<string name="AllProviders">Kaikki sivustot</string>
+	<string name="AllEnabledProviders">Kaikki käytössä olevat sivustot</string>
+	<string name="About">Tietoja</string>
+	<string name="AllSubtitlesDownloaded">Kaikki ({0}) tekstitykset ladattu!</string>
+	<string name="AllSubtitlesCanceledDownload">Kaikkien ({0}) tekstitykset lataus peruutettu!</string>
+	<string name="All">Kaikki</string>
+	<string name="AllSubtitlesDeleted">Kaikki ({0}) tekstitykset poistettu!</string>
+	<string name="AboutText">SubCentral on erillinen tekstityslisäosa MediaPortal HTPC-sovellukselle. Lisäosa mahdollistaa tekstitysten etsimisen ja lataamisen elokuviin ja TV-ohjelmiin käyttäen suosittuja Moving Pictures- ja MP-TVSeries-lisäosia. Lisäosassa on myös liitännät, jotka mahdollistavat lisäosan helpon integroimisen myös mihin tahansa muuhun lisäosaan.
+Paras tapa käyttää lisäosaa on avata Moving Pictures- tai MP-TVSeries-lisäosa, selata elokuva/TV-ohjelma ja valita 'Hae tekstityksiä'. Moving Pictures-lisäosassa (tuettu versio on 1.0.3 tai suurempi), kohde sijaitsee yleensä valikossa tai erillisessä painikkeessa yksityiskohdat-ikkunassa (riippuen käytettävästä ulkoasusta). TVSeries-lisäosassa (tuettu versio on 2.6.0 tai suurempi), avaa jakson ponnahdusvalikko ja valita 'Lataa...' ja sen jälkeen 'Hae tekstitys'. SubCentralin tekstitysten hakuehtoja voi muokata paremman hakutuloksen saavuttamiseksi.
+Jos lisäosa avataan päävalikosta (kuten nyt), manuaalinen haku on mahdollinen ja voit luoda omia hakulauseita elokuville tai TV-ohjelmille.
+Käytä valikkoa valitaksesi tekstitysten kielen. Käytä MediaPortalin asetusohjelmaa määrittääksesi yksityiskohtaisempia asetuksia (ryhmien/sivustojen valitsemiseen, järjestämiseen ja nimeämiseen sekä kieliasetusten ja latauskansioiden valintaan).
+Haun valmistuttua voit järjestää tuloksia valikosta ja ladata tekstityksiä.
+Jos pidät lisäosasta, voit tukea sen kehitystyötä lahjoittamalla rahaa PayPal:in kautta. Lisätietoja projektista löytyy MediaPortalin foorumeilta tai meidän Google Code-sivulta!
+</string>
+
+	<!-- B -->
+	<string name="Back">Takaisin</string>
+
+	<!-- C -->
+	<string name="CannotLoadSkin">Ei voitu ladata SubCentralin\nulkoasutiedostoa!</string>
+	<string name="Cancel">Peruuta</string>
+	<string name="Confirm">Vahvista</string>
+	<string name="ClearFiles">Tyhjennä tiedostot</string>
+	<string name="ClearMedia">Tyhjennä tallennusmedia</string>
+	<string name="CanceledDownload">Lataus peruutettu!</string>
+	<string name="ContextMenu">Ponnahdusvalikko</string>
+	<string name="CannotUseManualSearch">Manuaalista hakua ei voitu aloittaa, koska\nabsoluuttisia latauskansioita ei ole määritelty.\n.Käytä asetusohjelmaa lisätäksesi niitä.</string>
+	<string name="CannotClearMedia">Tiedostoja ei voitu tyhjentää, koska\nabsoluuttisia latauskansiota ei ole määritelty.\nKäytä asetusohjelmaa lisätäksesi niitä.</string>
+	<string name="Completed">Valmistunut</string>
+
+	<!-- D -->
+	<string name="DefaultFor">Oletus kohteelle: {0}</string>
+	<string name="DownloadFoderDoesNotExistCreate">Latauskansiota ei ole olemassa.\nLuodaanko se?</string>
+	<string name="Download">Lataa</string>
+	<string name="DownloadTo">Lataa kohteeseen...</string>
+	<string name="DefaultFolderInaccessible">Oletuslatatuskansio ({0}) ei ole saatavilla! Valitse joku toinen kansio.</string>
+	<string name="DefaultFolderNotWritable">Oletuslatauskansioon ({0}) ei voi kirjoittaa! Valitse joku toinen kansio.</string>
+	<string name="DefaultDownloadFoderDoesNotExistCreate">Oletuslatauskansiota:\n{0}\nei ole olemassa.\nLuodaanko se?</string>
+	<string name="Default">Oletus</string>
+	<string name="DeleteSubtitles">Poista tekstityksiä</string>
+
+	<!-- E -->
+	<string name="Error">Virhe</string>
+	<string name="ExternalPlugin">ulkoinen lisäosa</string>
+	<string name="ErrorWhileDownloadingSubtitles">Virhe tekstitysten lataamisessa!</string>
+	<string name="ErrorWhileDownloadingSubtitlesWithReason">Virhe tekstitysten lataamisessa: {0}</string>
+	<string name="ErrorWhileRetrievingSubtitles">Virhe tekstitysten hakemisessa!</string>
+	<string name="ErrorWhileRetrievingSubtitlesWithReason">Virhe tekstitysten hakemisessa: {0}</string>
+	<string name="ErrorWhileCreatingDirectory">Virhe kansion luomisessa!</string>
+
+	<!-- F -->
+	<string name="FoundSubtitles">Löytyneet tekstitykset</string>
+	<string name="From">Sivustolta: {0}</string>
+
+	<!-- G -->
+	<string name="GroupS">Ryhmä(t)</string>
+	<string name="GroupProviderDefault">Ryhmän/sivuston oletus</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string name="Initializing">Käynnistetään</string>
+	<string name="IMDbID">IMDb ID: {0}</string>
+
+	<!-- L -->
+	<string name="Languages">Kielet</string>
+	<string name="Language">Kieli</string>
+	<string name="Local">Paikallinen (media kansioissa)</string>
+
+	<!-- M -->
+	<string name="Movies">Elokuvat</string>
+	<string name="ManualSearch">Manuaalinen haku</string>
+	<string name="ModifySearch">Muokkaa hakua</string>
+	<string name="MediaFilesDifferFromSubtitleFiles">Mediatiedostojen lukumäärä eroaa tekstitystiedostojen lukumäärästä. Väärät tekstitykset?</string>
+	<string name="MovieIMDb">Elokuva (IMDb)</string>
+	<string name="Movie">Elokuva</string>
+	<string name="MediaNoSubtitles">Medialle ei löytynyt yhtään tekstitystä!</string>
+	<string name="MediaOnlyInternalSubtitles">Medialle löydettiin vain sisäiset tekstitykset!</string>
+	<string name="MediaWrongMarkHasSubtitles">Medialla {0} on merkintä siitä, että tekstitykset ovat saatavilla,\nmutta yhtään tekstitystä ei löytynyt. Haluatko merkitä\n ettei tekstityksiä ole saatavilla?</string>
+	<string name="MediaMaybeInternalSubtitles">(sisäiset tekstitykset voivat silti olla saatavilla)</string>
+	<string name="MediaHasSubtitles">Medialla on jo tekstitykset. Jos haluat poistaa ne, käytä valikon toimintoa.</string>
+	<string name="MediaNoMoreSubtitles">Ei löytynyt lisää tektityksiä.\nHaluatko merkitä ettei tekstityksiä ole saatavilla\nsivustolla ({0})?</string>
+	<string name="MediaWrongMarkNoSubtitles">Medialla {0} on merkintä\nettei tekstityksiä ole saatavilla, mutta ne kuitenkin löydettiin.\nHaluatko korjata merkinnän ja\nasettaa merkinnän tekstitykset saatavilla?</string>
+
+	<!-- N -->
+	<string name="NewGroup">Uusi ryhmä</string>
+	<string name="NoResultsFound">Hakutuloksia ei löytynyt</string>
+	<string name="NoSubtitlesFound">Tekstityksiä ei löytynyt</string>
+	<string name="NoDownloadFolders">Tälle medialle ei löytynyt latauskansiota</string>
+	<string name="NotEnoughDataForSearch">Ei tarpeeksi tietoja tekstitysten hakuun</string>
+	<string name="Name">Nimi</string>
+	<string name="NoSorting">Ei lajittelua</string>
+	<string name="NoSubtitlesDelete">Poistettavia tekstitystiedostoja ei löytynyt.</string>
+	<string name="NoSubtitlesDownloaded">Tekstityksiä ei löytynyt!</string>
+	<string name="NoSubtitlesDownloadedWithReason">Tekstityksiä ei ladattu: {0}</string>
+	<string name="NoSubtitlesInChosen">Kohteesta ei löytynyt yhtään tekstitystä. Palvelimen virhe?</string>
+
+	<!-- O -->
+	<string name="OKSearch">OK/Hae</string>
+	<string name="OK">OK</string>
+
+	<!-- P -->
+	<string name="ProviderS">Sivusto(t)</string>
+
+	<!-- Q -->
+	<string name="QueryingProviders">Haetaan sivustoilta</string>
+
+	<!-- R -->
+	<string name="Revert">Palauta</string>
+
+	<!-- S -->
+	<string name="Search">Haku</string>
+	<string name="SubtitleDownloaderUnavailable">Onko SubtitleDownloader.dll saatavilla?</string>
+	<string name="SubtitleSearch">Tekstityshaku</string>
+	<string name="SearchingSubtitles">Haetaan tekstityksiä...</string>
+	<string name="SelectLanguages">Valitse kielet</string>
+	<string name="SubtitlesExist">Tekstitystiedosto on jo olemassa.\nKorvataanko olemassa oleva tekstitys?</string>
+	<string name="SubtitlesDownloaded">Tekstitykset ladattu!</string>
+	<string name="SelectDownloadFolder">Valitse latauskansio</string>
+	<string name="SubtitleS">Tekstitys(tä)</string>
+	<string name="Subtitle">Tekstitys</string>
+	<string name="Subtitles">Tekstitykset</string>
+	<string name="SubtitlesDownloadedCount">{0} tekstitystä ladattu</string>
+	<string name="SubtitlesDownloadErrorCount">{0} tekstityksen lataus epäonnistui</string>
+	<string name="SubtitlesDownloadCanceledCount">{0} tekstityksen lataus peruutettu</string>
+	<string name="SelectFileForSubtitle">Valitse mediatiedosto kohteelle '{0}'</string>
+	<string name="SearchType">Hakutapa: {0}</string>
+	<string name="SiteDoesNotSupportIMDbIDSearch">Sivusto ei tue IMDb ID -hakua!</string>
+	<string name="SiteDoesNotSupportMovieSearch">Sivusto ei tue elokuvahakua!</string>
+	<string name="SiteDoesNotSupportTVShowSearch">Sivusto ei tue TV-ohjelma -hakua!</string>
+	<string name="Sorting">Lajitellaan</string>
+	<string name="Sort">Lajittele</string>
+	<string name="SortBy">Lajittele: {0}</string>
+	<string name="SortByLanguage">Lajittele tekstityksen kielen mukaan</string>
+	<string name="SortByName">Lajittele tekstityksen nimen mukaan</string>
+	<string name="SubtitleFilesToDelete">Poistettavat tekstitystiedostot</string>
+	<string name="SortByMediaTags">Lajittele mediatagien mukaan (jos mahdollista)</string>
+	<string name="SelectSubtitleForFile">Valitse tekstitys kohteelle '{0}'</string>
+
+	<string name="SkinTranslationFrom">Kohteesta</string>
+	<string name="SkinTranslationSearchType">Hakutapa</string>
+	<string name="SkinTranslationMediaFiles">Mediatiedostot</string>
+	<string name="SkinTranslationDownloadFolder">Latauskansio</string>
+	<string name="SkinTranslationSearchData">Hakutiedot</string>
+	<string name="SkinTranslationIMDbID">IMDb ID</string>
+	<string name="SkinTranslationTitle">Nimi</string>
+	<string name="SkinTranslationYear">Vuosi</string>
+	<string name="SkinTranslationSeason">Tuotantokausi</string>
+	<string name="SkinTranslationEpisode">Jakso</string>
+	<string name="SkinTranslationMovie">Elokuva</string>
+	<string name="SkinTranslationTVShow">TV-ohjelma</string>
+	<string name="SkinTranslationMediaTags">Mediatagit</string>
+	<string name="SkinTranslationAbsoluteNumbering">Absoluuttinen numerointi</string>
+
+	<!-- T -->
+	<string name="TVShows">TV-ohjelmat</string>
+	<string name="TVShow">TV-ohjelma</string>
+	<string name="TimedOutWhileRetrievingSubtitles">Aikakatkaisu tekstitystä noudettaessa!</string>
+	<string name="TooManySubtitles">Liian monta tekstitystä</string>
+	<string name="TooManySubtitlesQuestion">Pyydetyssä kohteessa on {0} tekstitystä.\nHaluatko ladata ne kaikki?</string>
+
+	<!-- U -->
+	<string name="UnableToImportDataFrom">Ei voitu tuoda tietoja\nkohteesta {0}.</string>
+	<string name="UnableToLoadSubtitleDownloader">Ei voitu ladata SubtitleDownloader -kirjastoa!</string>
+	<string name="UnableToDeleteSubtitleFile">Tekstitystiedostoa ei voitu poistaa!</string>
+	<string name="UnableToDeleteSubtitleFiles">Tekstitystiedostoja ei voitu poistaa:</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string name="Warning">Varoitus</string>
+	<string name="WrongFormatIMDbID">Väärä muoto IMDb ID:ssä (ttNNNNNNN)!</string>
+	<string name="WrongFormatYear">Väärä muoto vuosiluvussa (1900 - {0})!</string>
+	<string name="WrongFormatSeasonEpisode">{0} täytyy olla luku ja suurempi kuin 0!</string>
+
+	<!-- Y -->
+	<string name="PleaseSelectLanguages">Sinun täytyy valita vähintään yksi\nkieli!</string>
+
+</resources>

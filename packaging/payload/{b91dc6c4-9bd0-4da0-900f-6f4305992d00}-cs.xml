@@ -1,0 +1,190 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- SubCentral translation file -->
+<!-- Czech (CS) / Čeština -->
+<!-- Updated 8. May 2011 / 8. května 2011 -->
+<resources>
+	<!-- # -->
+
+	<!-- A -->
+	<string name="AllProviders">Všichni poskytovatelé</string>
+	<string name="AllEnabledProviders">Všichni aktivní poskytovatelé</string>
+	<string name="About">O programu</string>
+	<string name="AllSubtitlesDownloaded">Všechny ({0}) titulky byly staženy!</string>
+	<string name="AllSubtitlesCanceledDownload">Stahování všech ({0}) titulků bylo zrušeno!</string>
+	<string name="All">Vše</string>
+	<string name="AllSubtitlesDeleted">Všechny ({0}) titulky smazány!</string>
+	<string name="AboutText">
+SubCentral samostatný plugin pro titulky pro aplikaci MediaPortal. Účelem pluginu je umožnit uživateli vyhledávat a stahovat titulky k filmům a seriálům spravovaným populárními pluginy Moving Pictures a MP-TVSeries. 
+Obsahuje také rozhraní pro snadnou implementaci a integraci s ostatními pluginy.
+Nejjednodušší způsob použití pluginu je přímo v Moving Pictures nebo MP-TVSeries pluginech. Vyberte požadovaný film/seriál a zvolte položku "Získat titulky". V pluginu Moving Pictures (verze 1.0.3 nebo vyšší) se tato 
+položka nachází buď v menu, nebo jako samostatné tlačítko na stránce s detailem filmu (záleží na skinu). V pluginu MP-TVSeries (verze 2.6.0 nebo vyšší) najdete tuto položku v kontextovém menu pro danou epizdu 
+v sekci "Stáhnout..." -> "Získat titulky". Je zde také možnost upravit data která získává SubCentral z pluginů pro vlastní nastavení vyhledávání.
+Pokud je plugin otevřen z domovské stránky, je možno hledat titulky ručně se zadáváním vlastních dotazů na filmy nebo seriály.
+Pro výběr jazyků pro vyhledávání použijte položku v menu. Pro podrobné nastavení tohoto pluginu (výběr a řazení poskytovatelů vyhledávání, výběr a řazení jazyků a správu složek) použijte MediaPortal konfigurátor.
+Vyhledané titulky můžete řadit pomocí položek v menu a můžete je také stáhnout.
+Pokud se vám zdá plugin užitečný, můžete podpořit vývoj příspěvkem přes PayPal. Pro více informací o projektu nás navštivte na fóru MediaPortal nebo na naší stránce GoogleCode (http://subcentral.googlecode.com)
+    </string>
+
+	<!-- B -->
+	<string name="Back">Zpět</string>
+
+	<!-- C -->
+	<string name="CannotLoadSkin">Nelze načíst soubor skinu\npro SubCentral!</string>
+	<string name="Cancel">Storno</string>
+	<string name="Confirm">Potvrzení</string>
+	<string name="ClearFiles">Vyčistit soubory</string>
+	<string name="ClearMedia">Vyčistit média</string>
+	<string name="CanceledDownload">Stahování zrušeno!</string>
+	<string name="ContextMenu">Místní nabídka</string>
+	<string name="CannotUseManualSearch">Nelze spustit ruční vyhledávání\nprotože nejsou definovány\nsložky. Použijte konfigurační\nnástroj pro přidání složek.</string>
+	<string name="CannotClearMedia">Nelze vyčistit soubory médií protože\n nejsou definovány složky. Použijte\nkonfigurační nástroj pro přidání složek.</string>
+	<string name="Completed">Dokončeno</string>
+
+	<!-- D -->
+	<string name="DefaultFor">Výchozí pro: {0}</string>
+	<string name="DownloadFoderDoesNotExistCreate">Cílová složka neexistuje.\nChcete ji vytvořit?</string>
+	<string name="Download">Stáhnout</string>
+	<string name="DownloadTo">Stáhnout do...</string>
+	<string name="DefaultFolderNotWritable">Nelze zpasat do výchozí složky {0}! Prosím zvolte jinou.</string>
+	<string name="DefaultDownloadFoderDoesNotExistCreate">Výchozí složka:\n{0}\nneexistuje.\nChcete ji vytvořit?</string>
+	<string name="Default">Výchozí</string>
+	<string name="DeleteSubtitles">Smazat titulky</string>
+
+	<!-- E -->
+	<string name="Error">Chyba</string>
+	<string name="ExternalPlugin">externí plugin</string>
+	<string name="ErrorWhileDownloadingSubtitles">Chyba při stahování titulků!</string>
+	<string name="ErrorWhileDownloadingSubtitlesWithReason">Chyba při stahování titulků: {0}</string>
+	<string name="ErrorWhileRetrievingSubtitles">Chyba při vyhledávání titulků!</string>
+	<string name="ErrorWhileRetrievingSubtitlesWithReason">Chyba při vyhledávání titulků: {0}</string>
+	<string name="ErrorWhileCreatingDirectory">Chyba při vytváření adresáře!</string>
+
+	<!-- F -->
+	<string name="FoundSubtitles">Nalezené titulky</string>
+	<string name="From">Z: {0}</string>
+
+	<!-- G -->
+	<string name="GroupS">Skupina(y)</string>
+	<string name="GroupProviderDefault">Výchozí skupina/poskytovatel</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string name="Initializing">Inicializace</string>
+	<string name="IMDbID">IMDb ID: {0}</string>
+
+	<!-- L -->
+	<string name="Languages">Jazyky</string>
+	<string name="Language">Jazyk</string>
+	<string name="Local">Místní (ve složce médií)</string>
+
+	<!-- M -->
+	<string name="Movies">Filmy</string>
+	<string name="ManualSearch">Ruční vyhledávání</string>
+	<string name="ModifySearch">Upravit vyhledávání</string>
+	<string name="MediaFilesDifferFromSubtitleFiles">Počet souborů se liší od počtu titulků. Nesprávné titulky?</string>
+	<string name="MovieIMDb">Film (IMDb)</string>
+	<string name="Movie">Film</string>
+	<string name="MediaNoSubtitles">Nepodařilo se nalézt žádné titulky!</string>
+	<string name="MediaOnlyInternalSubtitles">Byly nalezeny pouze vložené titulky!</string>
+	<string name="MediaWrongMarkHasSubtitles">Pro soubor {0} údajně existují titulky\nale žádné se nepodařilo nalézt. Chcete opravit\npříznak a nastavit jej bez titulků?</string>
+	<string name="MediaMaybeInternalSubtitles">(může stále obsahovat vložené titulky)</string>
+	<string name="MediaHasSubtitles">Pro soubor již existují titulky. Pokud je chcete smazat, použijte položku v menu.</string>
+	<string name="MediaNoMoreSubtitles">Nepodařilo se nalézt žádné další titulky.\nCchete nastavit titulky jako nedostupné pro\ntohoto poskytovatele ({0})?</string>
+	<string name="MediaWrongMarkNoSubtitles">Pro soubor {0} údajně neexistují titulky\nale přesto se je podařilo nalézt. Chcete opravit\npříznak a nastavit je s titulky?</string>
+
+	<!-- N -->
+	<string name="NewGroup">Nová skupina</string>
+	<string name="NoResultsFound">Nebyly nalezeny žádné výsledky</string>
+	<string name="NoSubtitlesFound">Nebyly nalezeny žádné titulky</string>
+	<string name="NoDownloadFolders">Nebyly nalezeny žádné složky pro stahování pro tento soubor.</string>
+	<string name="NotEnoughDataForSearch">Pro vyhledávání není dostatek dat</string>
+	<string name="Name">Název</string>
+	<string name="NoSorting">Bez řazení</string>
+	<string name="NoSubtitlesDelete">Nebyly nalezeny titulky ke smazání.</string>
+	<string name="NoSubtitlesDownloaded">Nebyly staženy žádné titulky!</string>
+	<string name="NoSubtitlesDownloadedWithReason">Nebyly staženy žádné titulky: {0}</string>
+	<string name="NoSubtitlesInChosen">Nepodařilo se nalézt žádné titulky. Chyba serveru?</string>
+
+	<!-- O -->
+	<string name="OKSearch">OK/Vyhledat</string>
+	<string name="OK">OK</string>
+
+	<!-- P -->
+	<string name="ProviderS">Poskytovatel(é)</string>
+
+	<!-- Q -->
+	<string name="QueryingProviders">Dotazování poskytovatelů</string>
+
+	<!-- R -->
+	<string name="Revert">Vrátit zpět</string>
+
+	<!-- S -->
+	<string name="Search">Vyhledat</string>
+	<string name="SubtitleDownloaderUnavailable">Je SubtitleDownloader.dll k dispozici?</string>
+	<string name="SubtitleSearch">Vyhledání titulků</string>
+	<string name="SearchingSubtitles">Vyhledávání titulků...</string>
+	<string name="SelectLanguages">Výběr jazyků</string>
+	<string name="SubtitlesExist">Soubor titulků již existuje.\nPřepsat existující titulky?</string>
+	<string name="SubtitlesDownloaded">Titulky byly staženy!</string>
+	<string name="SelectDownloadFolder">Zvolte složku pro stažení</string>
+	<string name="SubtitleS">Titulky</string>
+	<string name="Subtitle">Titulky</string>
+	<string name="Subtitles">Titulky</string>
+	<string name="SubtitlesDownloadedCount">{0} titulky staženy</string>
+	<string name="SubtitlesDownloadErrorCount">{0} titulky se nepodařilo stáhnout</string>
+	<string name="SubtitlesDownloadCanceledCount">Stahování {0} titulků bylo zrušeno</string>
+	<string name="SelectFileForSubtitle">Vyberte soubor pro '{0}'</string>
+	<string name="SearchType">Typ vyhledávání: {0}</string>
+	<string name="SiteDoesNotSupportIMDbIDSearch">Poskytovatel nepodporuje vyhledávání pomocí IMDb ID!</string>
+	<string name="SiteDoesNotSupportMovieSearch">Poskytovatel nepodporuje vyhledávání filmů!</string>
+	<string name="SiteDoesNotSupportTVShowSearch">Poskytovatel nepodporuje vyhledávání seriálů!</string>
+	<string name="Sorting">Řazení</string>
+	<string name="Sort">Seřadit</string>
+	<string name="SortBy">Řadit podle: {0}</string>
+	<string name="SortByLanguage">Řadit podle jazyka titulků</string>
+	<string name="SortByName">Řadit podle názvu titulků</string>
+	<string name="SubtitleFilesToDelete">Soubory titulků ke smazání</string>
+	<string name="SortByMediaTags">Řadit podle tagů (je-li k dispozici)</string>
+	<string name="SelectSubtitleForFile">Vyberte titulky pro '{0}'</string>
+
+	<string name="SkinTranslationFrom">Z</string>
+	<string name="SkinTranslationSearchType">Typ vyhledávání</string>
+	<string name="SkinTranslationMediaFiles">Soubory</string>
+	<string name="SkinTranslationDownloadFolder">Složka pro stahování</string>
+	<string name="SkinTranslationSearchData">Data pro vyhledávání</string>
+	<string name="SkinTranslationIMDbID">IMDb ID</string>
+	<string name="SkinTranslationTitle">Název</string>
+	<string name="SkinTranslationYear">Rok</string>
+	<string name="SkinTranslationSeason">Sezóna</string>
+	<string name="SkinTranslationEpisode">Epizoda</string>
+	<string name="SkinTranslationMovie">Film</string>
+	<string name="SkinTranslationTVShow">Seriál</string>
+	<string name="SkinTranslationMediaTags">Tagy</string>
+	<string name="SkinTranslationAbsoluteNumbering">Absolutní číslování</string>
+
+	<!-- T -->
+	<string name="TVShows">Seriály</string>
+	<string name="TVShow">Seriál</string>
+	<string name="TimedOutWhileRetrievingSubtitles">Vypršel čas pro vyhledání titulků!</string>
+	<string name="TooManySubtitles">Příliš mnoho titulků</string>
+	<string name="TooManySubtitlesQuestion">Vyhledávaná položka obsahuje {0} titulků.\nChcete stáhnout všechny?</string>
+
+	<!-- U -->
+	<string name="UnableToImportDataFrom">Nelze importovat data\nz {0}.</string>
+	<string name="UnableToLoadSubtitleDownloader">Nelze načíst knihovnu SubtitleDownloader!</string>
+	<string name="UnableToDeleteSubtitleFile">Nelze smazat soubor titulků!</string>
+	<string name="UnableToDeleteSubtitleFiles">Nelze smazat soubory titulků:</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string name="Warning">Varování</string>
+	<string name="WrongFormatIMDbID">Nesprávný formát IMDb ID (ttNNNNNNN)!</string>
+	<string name="WrongFormatYear">Nesprávný formát roku (1900 - {0})!</string>
+	<string name="WrongFormatSeasonEpisode">{0} musí být číslo větší než 0!</string>
+
+	<!-- Y -->
+	<string name="PleaseSelectLanguages">Musíte zvolit alespoň jeden\njazyk!</string>
+
+</resources>

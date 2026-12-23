@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<window>
+	<controls>
+		<!-- 
+		This skin file is meant for all controls that should be visible for the user
+		when in the search view of the plugin. All controls should be tagged at a minimum
+		with "<visible>Control.IsVisible(102)</visible>". 
+		-->
+
+		<control>
+			<type>label</type>
+			<description>Number of Files Label</description>
+			<id>0</id>
+			<width>320</width>
+			<posX>1345</posX>
+			<posY>25</posY>
+			<label>#itemcount</label>
+			<font>font11</font>
+			<align>right</align>
+			<textcolor>ffffffff</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<control>
+			<description>group element</description>
+			<type>group</type>
+			<control>
+				<description>listcontrol</description>
+				<type>listcontrol</type>
+				<id>50</id>
+				<onleft>202</onleft>
+				<onright>202</onright>
+				<scrollOffset>2</scrollOffset>
+				<posX>811</posX>
+				<posY>271</posY>
+				<width>544</width>
+				<height>491</height>
+				<textureHeight>52</textureHeight>
+				<itemWidth>32</itemWidth>
+				<itemHeight>32</itemHeight>
+				<IconXOff>11</IconXOff>
+				<IconYOff>9</IconYOff>
+				<textXOff>11</textXOff>
+				<textXOff2>539</textXOff2>
+				<textYOff2>28</textYOff2>
+				<textXOff3>53</textXOff3>
+				<textYOff3>28</textYOff3>
+				<font>font12</font>	
+				<font2>font9</font2>	
+				<font3>font9</font3>	
+				<textYOff>2</textYOff>
+				<spinCanFocus>no</spinCanFocus>
+				<spinWidth>32</spinWidth>
+				<spinHeight>32</spinHeight>
+				<spinPosX>1291</spinPosX>
+				<spinPosY>704</spinPosY>
+				<PinIconXOff>627</PinIconXOff> 
+				<PinIconYOff>4</PinIconYOff>
+				<playedColor>ff77ccff</playedColor>
+				<textcolor2>ffffffff</textcolor2>
+				<textcolor3>ffffffff</textcolor3>
+				<visible>Control.IsVisible(102)</visible>
+				<animation effect="fade" time="250">visiblechange</animation>
+				<animation effect="fade" time="250">WindowClose</animation>
+			</control>
+		</control>
+
+        <control>
+            <description>Season Poster</description>
+            <type>image</type>
+            <id>911</id>
+            <posX>34</posX>
+            <posY>271</posY>
+            <width>273</width>
+            <height>405</height>
+            <texture>#SubCentral.Search.Media.Thumb</texture>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+		<control>
+			<description>Cover Art Default</description>
+			<type>image</type>
+			<id>0</id>
+			<keepaspectratio>no</keepaspectratio>
+            <posX>21</posX>
+            <posY>299</posY>
+            <width>273</width>
+            <height>256</height>
+			<texture>defaultVideoBig.png</texture>
+			<visible>Control.IsVisible(102)+!Control.HasThumb(911)<!--[String.Equals(#SubCentral.Search.Media.Thumb,)|String.Equals(#SubCentral.Search.Media.Thumb, )]--></visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+        <control>
+            <description>Cover Art Glass Overlay</description>
+            <type>image</type>
+            <id>0</id>
+            <posX>34</posX>
+            <posY>271</posY>
+            <width>243</width>
+            <height>189</height>
+            <texture>glassoverlay2.png</texture>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>36</posX>
+			<posY>686</posY>
+			<width>179</width>
+			<label>#SubCentral.Translation.From.Label</label>
+			<font>font11</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>34</posX>
+			<posY>684</posY>
+			<width>179</width>
+			<label>#SubCentral.Translation.From.Label</label>
+			<font>font11</font>
+			<textcolor>ffa9d0f7</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>184</posX>
+			<posY>685</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.Source.Name</label>
+			<font>font12</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>683</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.Source.Name</label>
+			<font>font12</font>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>36</posX>
+			<posY>718</posY>
+			<width>179</width>
+			<label>#SubCentral.Translation.SearchType.Label</label>
+			<font>font11</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>34</posX>
+			<posY>716</posY>
+			<width>179</width>
+			<label>#SubCentral.Translation.SearchType.Label</label>
+			<font>font11</font>
+			<textcolor>ffa9d0f7</textcolor>
+			<visible>Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>184</posX>
+			<posY>717</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.SearchType.NiceType</label>
+			<font>font12</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>715</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.SearchType.NiceType</label>
+			<font>font12</font>
+			<visible>Control.IsVisible(102)+!String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>184</posX>
+			<posY>717</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.SearchType.Text</label>
+			<font>font12</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>181</posX>
+			<posY>715</posY>
+			<width>600</width>
+			<label>#SubCentral.Search.SearchType.Text</label>
+			<font>font12</font>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<textcolor>ffFFA075</textcolor>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>273</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.Title</label>
+			<font>font14</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>271</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.Title</label>
+			<font>font14</font>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,NONE)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>273</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.TitleWithYear</label>
+			<font>font14</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+[String.Equals(#SubCentral.Search.SearchType.Type,MOVIE)|String.Equals(#SubCentral.Search.SearchType.Type,IMDb)]</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>271</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.TitleWithYear</label>
+			<font>font14</font>
+			<visible>Control.IsVisible(102)+[String.Equals(#SubCentral.Search.SearchType.Type,MOVIE)|String.Equals(#SubCentral.Search.SearchType.Type,IMDb)]</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>273</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.TitleWithSE</label>
+			<font>font14</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>271</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.TitleWithSE</label>
+			<font>font14</font>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,TVSHOW)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>316</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.IMDb.ID.Text</label>
+			<font>font14</font>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,IMDb)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>314</posY>
+			<width>456</width>
+			<label>#SubCentral.Search.Media.IMDb.ID.Text</label>
+			<font>font14</font>
+			<visible>Control.IsVisible(102)+String.Equals(#SubCentral.Search.SearchType.Type,IMDb)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<description>Media Files Key shadow</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>375</posY>
+			<font>font11</font>
+			<width>800</width>
+			<textcolor>ff222222</textcolor>
+			<label>#SubCentral.Translation.MediaFiles.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<description>Media Files Key</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>372</posY>
+			<font>font11</font>
+			<width>800</width>
+			<textcolor>ffa9d0f7</textcolor>
+			<label>#SubCentral.Translation.MediaFiles.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.AllNames,SubCentral.Search.Files.AllNames)+!string.equals(#SubCentral.Search.Files.AllNames,)+!string.equals(#SubCentral.Search.Files.AllNames, )+!string.equals(#SubCentral.Search.Files.AllNames,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<description>Media files shadow</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>401</posY>
+			<width>456</width>
+			<height>143</height>
+			<colordiffuse>ffffffff</colordiffuse>
+			<font>font11</font>
+			<label>#SubCentral.Search.Files.AllNames</label>
+			<seperator> SAME AS BELOW !!!</seperator>
+			<textcolor>ff222222</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<description>Media Files</description>
+			<type>textboxscrollup</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>399</posY>
+			<width>456</width>
+			<height>143</height>
+			<colordiffuse>ffffffff</colordiffuse>
+			<font>font11</font>
+			<label>#SubCentral.Search.Files.AllNames</label>
+			<seperator>----------------------------------------------------------------------------------------------------</seperator>
+			<textcolor>90ffffff</textcolor>
+			<visible>Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+		<!--<control>
+			<description>Media tags key shadow</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>576</posY>
+			<font>font11</font>
+			<width>800</width>
+			<textcolor>ff222222</textcolor>
+			<label>#SubCentral.Translation.MediaTags.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<description>Media tags key</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>574</posY>
+			<font>font11</font>
+			<width>800</width>
+			<textcolor>ffa9d0f7</textcolor>
+			<label>#SubCentral.Translation.MediaTags.Label</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		<!--<control>
+			<description>Media tags shadow</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>328</posX>
+			<posY>603</posY>
+			<font>font11</font>
+			<width>800</width>
+			<textcolor>ff222222</textcolor>
+			<label>#SubCentral.Search.Files.Tags</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>-->
+		<control>
+			<description>Media tags</description>
+			<type>fadelabel</type>
+			<id>0</id>
+			<posX>325</posX>
+			<posY>601</posY>
+			<font>font11</font>
+			<width>800</width>
+			<label>#SubCentral.Search.Files.Tags</label>
+			<visible>!string.contains(#SubCentral.Search.Files.Tags,SubCentral.Search.Files.Tags)+!string.equals(#SubCentral.Search.Files.Tags,)+!string.equals(#SubCentral.Search.Files.Tags, )+!string.equals(#SubCentral.Search.Files.Tags,  )+Control.IsVisible(102)</visible>
+			<animation effect="fade" time="250">visiblechange</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+
+	</controls>
+</window>

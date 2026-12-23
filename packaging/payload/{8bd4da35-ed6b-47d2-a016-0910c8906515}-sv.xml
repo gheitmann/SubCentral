@@ -1,0 +1,192 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- SubCentral translation file -->
+<!-- Swedish -->
+<!-- Note: English is the fallback for any strings not found in other languages -->
+<!-- Updated 8. December 2012 -->
+<resources>
+	<!-- # -->
+
+	<!-- A -->
+	<string name="AllProviders">Alla sidor</string>
+	<string name="AllEnabledProviders">Endast valda sidor</string>
+	<string name="About">Om</string>
+	<string name="AllSubtitlesDownloaded">Alla ({0}) undertexter har hämtats!</string>
+	<string name="AllSubtitlesCanceledDownload">Alla ({0}) hämtningar av undertexter har avbrutits!</string>
+	<string name="All">Alla</string>
+	<string name="AllSubtitlesDeleted">Alla ({0}) undertexter har raderats!</string>
+	<string name="AboutText">SubCentral är ett fristående insticksprogram för MediaPortal. Syftet är att med detta program låta användaren söka efter och hämta undertexter till filmer och tv-serier som visas i MediaPortal med de populära insticksprogrammen Moving Pictures och MP TV-Series. Det är gjort för att kunna implementeras i andra insticksprogram också.
+
+Det bästa sättet att använda detta insticksprogram är att Öppna Moving Pictures eller MP TV-Series, välja en film eller ett TV-Serieavnitt och välja "Undertexter". I Moving Pictures (stöds från version 1.0.3 eller senare), hittar du detta vanligtvis i menyn eller via en egen knapp på detalj-vyn för varje film (beroende på vilket Skin som används). I MP TV-Series (stöds från version 2.6.0 eller senare), öppnar man undermenyn för valt avsnitt och bläddrar till "Undertexter". Om man vill finns även möjlighet att välja precis vilka sök-kriterier som detta insticksprogram skall använda för en mer precis sökning.
+
+Om detta insticksprogram öppnats från hemskärmen (som just nu) går det ändå att söka manuellt genom att sätta egna kriterier (för film eller TV-serier). För att välja språk för undertextsökningen, använd menyvalet för just språk. För ett fler inställningsmöjligheter, öppna insticksprogrammets konfiguration i MediaPortals Configuration-applikation (där man kan göra urval, sortera och byta namn på de grupper och sidor som undertexterna hämtas ifrån samt välja språk och vart undertexterna skall sparas).
+
+När sökningen är klar så går det att sortera hur resultaten skall listas via menyn och här man kan såklart också ladda ner sina undertexter.
+Om du får glädje av detta insticksprogram får du gärna skänka en gåva till utvecklingen genom att donera via PayPal. För mer information om detta arbete, besök oss på MediaPortals forum eller på vår Google Code-sida!</string>
+
+	<!-- B -->
+	<string name="Back">Tillbaka</string>
+
+	<!-- C -->
+	<string name="CannotLoadSkin">Kunde inte ladda skin-filen\nför SubCentral!</string>
+	<string name="Cancel">Avbryt</string>
+	<string name="Confirm">Bekräfta</string>
+	<string name="ClearFiles">Rensa filer</string>
+	<string name="ClearMedia">Rensa media</string>
+	<string name="CanceledDownload">Avbruten nerladdning!</string>
+	<string name="ContextMenu">Undermeny</string>
+	<string name="CannotUseManualSearch">Manual sökning är inte möjlig, då \ningen nerladdningsmapp är vald.\nStäll in en nerladdningskatalog i insticksprogrammets konfiguration.</string>
+	<string name="CannotClearMedia">Det går inte att rensa mediafilerna då\ningen nerladdningsmapp  är vald.\nStäll in en nerladdningskatalog i insticksprogrammets konfiguration.</string>
+	<string name="Completed">Färdiga</string>
+
+	<!-- D -->
+	<string name="DefaultFor">Förinställt för: {0}</string>
+	<string name="DownloadFoderDoesNotExistCreate">Nerladdningsmappen existerar inte.\nVill du skapa den?</string>
+	<string name="Download">Nerladdning</string>
+	<string name="DownloadTo">Ladda ner till...</string>
+	<string name="DefaultFolderInaccessible">Den förvalda nerladdningsmappen ({0}) är inte tillgänglig! Välj en annan plats.</string>
+	<string name="DefaultFolderNotWritable">Det går inte att skriva till den förvalda nerladdningsmappen ({0})! Välj en annan plats.</string>
+	<string name="DefaultDownloadFoderDoesNotExistCreate">Den förvalda nerladdningsmappen:\n{0}\nexisterar inte.\nVill du skapa den?</string>
+	<string name="Default">Förvalt</string>
+	<string name="DeleteSubtitles">Radera undertexter</string>
+	<string name="Done">Färdig</string>
+
+	<!-- E -->
+	<string name="Error">Fel</string>
+	<string name="ExternalPlugin">externt insticksprogram</string>
+	<string name="ErrorWhileDownloadingSubtitles">Fel vid hämtning av undertexter!</string>
+	<string name="ErrorWhileDownloadingSubtitlesWithReason">Fel vid hämtning av undertext: {0}</string>
+	<string name="ErrorWhileRetrievingSubtitles">Fel vid hämtning av undertext!</string>
+	<string name="ErrorWhileRetrievingSubtitlesWithReason">Fel vid hämtning av undertext: {0}</string>
+	<string name="ErrorWhileCreatingDirectory">Fel vid skapande av katalog!</string>
+
+	<!-- F -->
+	<string name="FoundSubtitles">Undertext hittad</string>
+	<string name="From">Från: {0}</string>
+	<string name="Finishing">Avslutar...</string>
+
+	<!-- G -->
+	<string name="GroupS">Grupp(er)</string>
+	<string name="GroupProviderDefault">Förinställd Grupp/Sida</string>
+
+	<!-- H -->
+
+	<!-- I -->
+	<string name="Initializing">Påbörjar</string>
+	<string name="IMDbID">IMDb ID: {0}</string>
+
+	<!-- L -->
+	<string name="Languages">Språk</string>
+	<string name="Language">Språk</string>
+	<string name="Local">Lokalt (i media-mappar)</string>
+
+	<!-- M -->
+	<string name="Movies">Filmer</string>
+	<string name="ManualSearch">Manuell sökning</string>
+	<string name="ModifySearch">Ändra sökning</string>
+	<string name="MediaFilesDifferFromSubtitleFiles">Antalet media-filer matchar inte antalet undertexter. Fel undertext vald?</string>
+	<string name="MovieIMDb">Film (IMDb)</string>
+	<string name="Movie">Film</string>
+	<string name="MediaNoSubtitles">Kunde inte hitta undertext som passar detta media!</string>
+	<string name="MediaOnlyInternalSubtitles">Endast inbäddade undertexter funna för detta media!</string>
+	<string name="MediaWrongMarkHasSubtitles">Media från {0} är flaggad som "har undertexter"\nmen insticksprogrammet kan inte hitta någon undertextfil.Vill du rätta till detta och \nflagga filen som "saknar undertexter"?</string>
+	<string name="MediaMaybeInternalSubtitles">(kan möjligtvis ha inbäddad undertext)</string>
+	<string name="MediaHasSubtitles">Detta media har redan undertexter. Om du vill radera dessa, använd knappen i menyn.</string>
+	<string name="MediaNoMoreSubtitles">Det går inte att hitta fler undertexter för denna mediafil.\nVill du flagga den som "undertext finns inte" hos \n{0}?</string>
+	<string name="MediaWrongMarkNoSubtitles">Media från {0} är flaggad som "saknar undertexter"\nmen insticksprogrammet hittade\nundertexter. Vill du rätta till detta och \nflagga filen som "har undertexter"?</string>
+	<string name="MultiSelectDialog">Flervals-dialog</string>
+
+	<!-- N -->
+	<string name="NewGroup">Ny grupp</string>
+	<string name="NoResultsFound">Inga träffar</string>
+	<string name="NoSubtitlesFound">Inga undertexter funna</string>
+	<string name="NoDownloadFolders">Ingen giltig nerladdningsmapp för denna media kunde hittas.</string>
+	<string name="NotEnoughDataForSearch">Sökningen har inte tillräckligt med data för hitta undertext</string>
+	<string name="Name">Namn</string>
+	<string name="NoSorting">Sortera inte</string>
+	<string name="NoSubtitlesDelete">Det finns ingen undertext att radera.</string>
+	<string name="NoSubtitlesDownloaded">Ingen undertext hämtades!</string>
+	<string name="NoSubtitlesDownloadedWithReason">Ingen undertext hämtades: {0}</string>
+	<string name="NoSubtitlesInChosen">Det gick inte att hitta undertext i hämtat paket. Serverfel?</string>
+
+	<!-- O -->
+	<string name="OKSearch">OK/Sök</string>
+	<string name="OK">OK</string>
+
+	<!-- P -->
+	<string name="ProviderS">Sökmotor(er)</string>
+
+	<!-- Q -->
+	<string name="QueryingProviders">Kör sökmotorer</string>
+
+	<!-- R -->
+	<string name="Revert">Återgå</string>
+
+	<!-- S -->
+	<string name="Search">Sök</string>
+	<string name="SubtitleDownloaderUnavailable">Kontrollera att SubtitleDownloader.dll är tillgänglig.</string>
+	<string name="SubtitleSearch">Undertextsökning</string>
+	<string name="SearchingSubtitles">Söker efter undertext...</string>
+	<string name="SelectLanguages">Välj språk</string>
+	<string name="SubtitlesExist">Undertextfil finns redan.\nSkriv över existerande undertext?</string>
+	<string name="SubtitlesDownloaded">Undertext har hämtats!</string>
+	<string name="SelectDownloadFolder">Välj mapp för nerladdning</string>
+	<string name="SubtitleS">Undertext(er)</string>
+	<string name="Subtitle">Undertext</string>
+	<string name="Subtitles">Undertexter</string>
+	<string name="SubtitlesDownloadedCount">{0} undertext(er) har hämtats</string>
+	<string name="SubtitlesDownloadErrorCount">{0} undertext(er) kunde inte hämtas</string>
+	<string name="SubtitlesDownloadCanceledCount">nerladdning av {0} undertext(er) har avbrutits</string>
+	<string name="SelectFileForSubtitle">Välj mediafil för  '{0}'</string>
+	<string name="SearchType">Söktyp: {0}</string>
+	<string name="SiteDoesNotSupportIMDbIDSearch">Sidan stöder inte sökning med IMDb ID!</string>
+	<string name="SiteDoesNotSupportMovieSearch">Sidan stöder inte filmsökning!</string>
+	<string name="SiteDoesNotSupportTVShowSearch">Sidan stöder inte TV-seriesökning!</string>
+	<string name="Sorting">Sortering</string>
+	<string name="Sort">Sortera</string>
+	<string name="SortBy">Sortera efter: {0}</string>
+	<string name="SortByLanguage">Sortera efter undertextspråk</string>
+	<string name="SortByName">Sortera efter undertext-namn</string>
+	<string name="SubtitleFilesToDelete">Undertextfiler att radera</string>
+	<string name="SortByMediaTags">Sortera efter media-taggar (om möjligt)</string>
+	<string name="SelectSubtitleForFile">Välj undertext till '{0}'</string>
+
+	<string name="SkinTranslationFrom">Från</string>
+	<string name="SkinTranslationSearchType">Sökningstyp</string>
+	<string name="SkinTranslationMediaFiles">Mediafiler</string>
+	<string name="SkinTranslationDownloadFolder">Nerladdningsmapp</string>
+	<string name="SkinTranslationSearchData">Sökningsdata</string>
+	<string name="SkinTranslationIMDbID">IMDb-ID</string>
+	<string name="SkinTranslationTitle">Titel</string>
+	<string name="SkinTranslationYear">År</string>
+	<string name="SkinTranslationSeason">Säsong</string>
+	<string name="SkinTranslationEpisode">Avsnitt</string>
+	<string name="SkinTranslationMovie">Film</string>
+	<string name="SkinTranslationTVShow">TV-serie</string>
+	<string name="SkinTranslationMediaTags">Media-taggar</string>
+	<string name="SkinTranslationAbsoluteNumbering">Absolut numrering</string>
+
+	<!-- T -->
+	<string name="TVShows">TV-serier</string>
+	<string name="TVShow">TV-serie</string>
+	<string name="TimedOutWhileRetrievingSubtitles">Hämtningen av undertext tog för lång tid!</string>
+	<string name="TooManySubtitles">(För) många undertexter</string>
+	<string name="TooManySubtitlesQuestion">Vald undertext har {0} undertextfiler.\nVill du hämta samtliga filer?</string>
+
+	<!-- U -->
+	<string name="UnableToImportDataFrom">Kunde inte samla data från\n{0}.</string>
+	<string name="UnableToLoadSubtitleDownloader">Kunde inte hitta SubtitleDownloader-biblioteket!</string>
+	<string name="UnableToDeleteSubtitleFile">Lyckades inte radera undertext-filen!</string>
+	<string name="UnableToDeleteSubtitleFiles">Lyckades inte radera undertextfiler::</string>
+
+	<!-- V -->
+
+	<!-- W -->
+	<string name="Warning">Varning</string>
+	<string name="WrongFormatIMDbID">Fel format för IMDb-ID (ttNNNNNNN)!</string>
+	<string name="WrongFormatYear">Fel format för årtal (1900 - {0})!</string>
+	<string name="WrongFormatSeasonEpisode">{0} måste vara ett nummer och större än 0!</string>
+
+	<!-- Y -->
+	<string name="PleaseSelectLanguages">Du måste välja i alla fall ett\nspråk!</string>
+
+</resources>
