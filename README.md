@@ -14,12 +14,12 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 
 | Item | Value |
 |---|---|
-| Version | **1.2.10.999** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
-| Package | `dist/SubCentral-1.2.10.999-MP139.mpe1` - 68 payload files, 2.78 MB |
+| Version | **1.2.12.0** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
+| Package | `dist/SubCentral-1.2.12.0-MP139.mpe1` - 26 payload files, 0.78 MB, no `%Skin%` entries |
 | Plugin | `%Plugins%\Windows\SubCentral.dll` (AnyCPU, ILMerge of SubCentral + NLog 3.1.0 with `/internalize`) |
 | Dependencies | `SubtitleDownloader.dll` 3.1.4, `MediaInfo.Wrapper.dll` (added to `%Plugins%\Windows`) |
 | Subtitle providers | 11 files in `%Plugins%\Windows\SubtitleDownloaders` (ItalianSubs, SeriesSub, SousTitresEu, Sratim, SubsCenterOrg, Subsfactory, Titlovi.com, TitulkyCom) |
-| Skin files | Titan (9 files), Default and DefaultWide (16 files each), 10 languages, 2 thumbs |
+| Skin files | None: the maintained MediaPortal 1.39 skins own the SubCentral layouts; 10 languages, 2 thumbs ship with the package |
 
 ## What the port changes
 
@@ -41,10 +41,14 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
   compiled against; the merged plugin needs no external NLog.
 - `SubtitleDownloader.dll` and `MediaInfo.Wrapper.dll` added to the package (the
   upstream xmp2 did not list them).
-- Titan 1920x1080 skin files added (`SubCentral.xml`, `SubCentral.Main.xml`,
-  `SubCentral.Search.xml`, `SubCentral.ModifySearch.xml` plus media) for the
-  default MediaPortal 1.39 skin. The package installs them to `%Skin%\Titan`;
-  the stock DefaultWideHD skin files of MediaPortal 1.39 are used unchanged.
+- Titan 1920x1080 skin files (`SubCentral.xml`, `SubCentral.Main.xml`,
+  `SubCentral.Search.xml`, `SubCentral.ModifySearch.xml` plus media) were
+  previously installed to `%Skin%\Titan`.
+- 1.2.12.0 removes every `%Skin%` entry (222 of 248 entries): the package
+  ships only the plugin payload (DLLs, subtitle providers, 10 languages,
+  2 thumbs). The maintained MediaPortal 1.39 skins carry the SubCentral
+  layouts; Maya 1.0.2.1 adds the absolute numbering checkmark (control 226)
+  that SubCentral 1.2.x expects.
 - Package from `Release/SubCentral.xmp2` via `tools/xmp2_to_template.py`,
   `MpeIndex`, `tools/package.py`; MediaPortal dependency widened to
   1.4.0.0 - 1.999 (warning only); `Force to uninstall on update` = no.
@@ -60,12 +64,13 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 | MP-TVSeries preflight with dependency set | PASS - SubCentral 1.2.2.312 -> 1.2.9.0 resolved by simple name |
 | Clean client x64 / x86 | `PluginManager: '...\SubCentral.dll' file version: 1.2.9`, `Window: SubCentral.GUI.SubCentralGUI init` |
 | GUI window on Titan | renders in both clients (1952x1148 screenshots: Titan header `SubCentral - About`, clock/date, about text, page 1/2); x64 log errors 0, x86 baseline errors only |
+| Cleaned package 1.2.12.0 | MPE1 preflight PASS (26 package files, x64); install into the portable x64/x86 clients writes only the plugin payload, 0 file changes; window 84623 opens on Maya x64/x86 and Titan x64, 0 missing controls, 0 skin errors |
 
 ## Open items
 
 - The search result view requires Moving Pictures or MP-TVSeries as data source;
   the manual search view requires a configured download folder. Both views are
-  included in the Titan skin files and all controls required by the plug-in are
+  laid out by the skin layouts and all controls required by the plug-in are
   resolved (`CheckAndTranslateSkin` passes), but they are not opened in the clean
   test clients.
 
