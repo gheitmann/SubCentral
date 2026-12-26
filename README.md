@@ -14,8 +14,8 @@ SubCentral plug-in 1.2.7 (SilentException, seco;
 
 | Item | Value |
 |---|---|
-| Version | **1.2.12.0** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
-| Package | `dist/SubCentral-1.2.12.0-MP139.mpe1` - 26 payload files, 0.78 MB, no `%Skin%` entries |
+| Version | **1.2.12.1** (upstream xmp2 1.2.7.0, assembly 1.2.9.0) |
+| Package | `dist/SubCentral-1.2.12.1-MP139.mpe1` - 27 payload files, 0.78 MB, no `%Skin%` entries; installs `SratimUtils.dll` to `%Plugins%\Windows` so the Sratim provider assembly resolves |
 | Plugin | `%Plugins%\Windows\SubCentral.dll` (AnyCPU, ILMerge of SubCentral + NLog 3.1.0 with `/internalize`) |
 | Dependencies | `SubtitleDownloader.dll` 3.1.4, `MediaInfo.Wrapper.dll` (added to `%Plugins%\Windows`) |
 | Subtitle providers | 11 files in `%Plugins%\Windows\SubtitleDownloaders` (ItalianSubs, SeriesSub, SousTitresEu, Sratim, SubsCenterOrg, Subsfactory, Titlovi.com, TitulkyCom) |
