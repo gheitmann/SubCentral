@@ -24,7 +24,7 @@
       <posY>276</posY>
       <width>38</width>
       <height>38</height>
-      <texture>checkmark_checked.png</texture>
+      
       <visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,MOVIE)</visible>
     </control>
 
@@ -50,7 +50,7 @@
       <posY>356</posY>
       <width>38</width>
       <height>38</height>
-      <texture>checkmark_checked.png</texture>
+      
       <visible>Control.IsVisible(103)+String.Equals(#SubCentral.ModifySearch.SearchType.Type,TVSHOW)</visible>
     </control>
 

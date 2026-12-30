@@ -22,7 +22,7 @@
 			<ondown>217</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -43,7 +43,7 @@
 			<ondown>216</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -100,7 +100,7 @@
 			<ondown>223</ondown>
 			<textXOff>20</textXOff>
 			<textYOff>6</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>50</height>
 			<width>770</width>
@@ -138,7 +138,7 @@
 			<ondown>221</ondown>
 			<textXOff>20</textXOff>
 			<textYOff>6</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>50</height>
 			<width>770</width>
@@ -176,7 +176,7 @@
 			<ondown>224</ondown>
 			<textXOff>20</textXOff>
 			<textYOff>6</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>50</height>
 			<width>770</width>
@@ -214,7 +214,7 @@
 			<ondown>225</ondown>
 			<textXOff>20</textXOff>
 			<textYOff>6</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>50</height>
 			<width>230</width>
@@ -252,7 +252,7 @@
 			<ondown>214</ondown>
 			<textXOff>20</textXOff>
 			<textYOff>6</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>left</textalign>
 			<height>50</height>
 			<width>230</width>
@@ -317,7 +317,7 @@
 			<ondown>211</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -356,7 +356,7 @@
 			<ondown>211</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -378,7 +378,7 @@
 			<ondown>212</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
@@ -400,7 +400,7 @@
 			<ondown>213</ondown>
 			<textXOff>0</textXOff>
 			<textYOff>0</textYOff>
-			<font>font15</font>
+			<font>font14</font>
 			<textalign>center</textalign>
 			<visible>Control.IsVisible(103)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
