@@ -81,7 +81,6 @@
       <texture>fanart_overlay_top.png</texture>
     </control>
 
-    <import>common.time.xml</import>
 
     <control>
       <description>Current View</description>
