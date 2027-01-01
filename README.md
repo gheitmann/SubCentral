@@ -1,5 +1,13 @@
 # SubCentral for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/Mediaportal-Plugin-Team/subcentral
+- Original author(s): SilentException, seco
+- Licence: See the upstream repository (no separate licence file in the tree; plugin headers refer to the MediaPortal licence).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 SubCentral is a standalone subtitles plug-in for MediaPortal: it searches and
 downloads subtitles for movies and TV shows managed by popular plug-ins
 (Moving Pictures, MP-TVSeries, My Films, ...) and provides a search dialog with
